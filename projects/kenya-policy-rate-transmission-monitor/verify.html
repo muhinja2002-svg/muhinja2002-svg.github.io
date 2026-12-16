@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How this was verified: Kenya interest rate pass-through</title>
+<meta name="description" content="Sources, method, recomputation steps and limits behind How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://muhinja2002-svg.github.io/projects/kenya-policy-rate-transmission-monitor/verify.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<meta property="og:site_name" content="Rawlings Muhinja">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How this was verified: Kenya interest rate pass-through">
+<meta property="og:description" content="Sources, method, recomputation steps and limits behind How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026.">
+<meta property="og:url" content="https://muhinja2002-svg.github.io/projects/kenya-policy-rate-transmission-monitor/verify.html">
+<meta property="og:image" content="https://muhinja2002-svg.github.io/og-kenya-policy-rate-transmission-monitor.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How this was verified: Kenya interest rate pass-through">
+<meta name="twitter:description" content="Sources, method, recomputation steps and limits behind How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026.">
+<meta name="twitter:image" content="https://muhinja2002-svg.github.io/og-kenya-policy-rate-transmission-monitor.png">
+<meta name="twitter:image:alt" content="How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../../index.html">Rawlings Muhinja</a>
+<nav class="main" aria-label="Main"><ul>
+<li><a href="../../projects.html" aria-current="page">Work</a></li>
+<li><a href="../../skills.html">Skills</a></li>
+<li><a href="../../hire.html">Hire</a></li>
+<li><a href="../../about.html">About</a></li>
+<li><a href="../../writing.html">Writing</a></li>
+<li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
+</ul></nav></div></header>
+<main id="main">
+<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="index.html">How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026</a></p>
+<article class="article" style="max-width:52rem"><p class="kicker">How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026</p><h1>How this was verified</h1>
+<p>Rawlings Muhinja | Independent Financial Analysis | Data extracted 8 December 2026 | Page rebuilt 14 December 2026 | Association only</p>
+<p>This page says where every figure comes from, how it was checked, what was not checked and what was never run. The project summary is on the main page. Every figure here is produced by code published in the project's repository. The proof-strip figures were re-derived from the raw files on 14 December 2026 and matched the earlier results line for line; the charts, brief and workbook were rebuilt the same day with no value changed and the unit tests were re-run (see Check results); every other check below was run on 11 December 2026.</p>
+<p>Terms used on this page: pp = percentage points; bp = basis points (0.01 pp); CBR = Central Bank Rate; CBK = Central Bank of Kenya; KNBS = Kenya National Bureau of Statistics; MPC = Monetary Policy Committee; CI = 95% confidence interval; KES/USD = Kenyan shillings per US dollar; RBCP = Risk-Based Credit Pricing model.</p>
+<h2>Headline figures</h2>
+<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pass-through estimate</th>
+<th>Across six variants</th>
+<th>Reproduced from raw files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0.79</strong> pp per 1 pp (95% CI 0.58 to 1.00), 45 monthly observations, Jan 2023 to Sep 2026</td>
+<td><strong>0.71 to 0.80</strong></td>
+<td><strong>20 of 20</strong> headline figures</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle figure is the range of the same estimate under lags 3 and 9, an exchange-rate control, a sample ending Feb 2026, and increases and cuts estimated separately. The long-run error-correction estimate (1.11, interval 0.46 to 1.77) is a different quantity and sits outside this range. All figures are associations in monthly data, not measured causes.</p>
+<h2>1. Business question</h2>
+<p>How closely, and with what delay, did bank lending rates, credit growth and inflation move with the Central Bank of Kenya's rate decisions between 2023 and 2026, so that the Monetary Policy Committee, bank treasuries and public-finance analysts can judge how well the policy rate and borrowing costs line up?</p>
+<h2>2. Answer in 60 seconds</h2>
+<ul>
+<li><strong>Lending rates moved with the CBR within about a quarter.</strong> Each 1 pp change in the Central Bank Rate (CBR) was associated with a 0.79 pp change in the weighted average lending rate over the following six months (95% CI 0.58 to 1.00), on average 2.6 months later. Increases (0.79) and cuts (0.76) look alike (difference p = 0.91).</li>
+<li><strong>Credit growth and inflation moved the other way, with longer lags, and these are the weakest estimates.</strong> With later CBR changes and the KES/USD change held fixed, a 1 pp CBR rise was associated with -2.97 (-4.36 to -1.57) pp in credit growth after 6 months and -1.27 (-2.20 to -0.35) pp in inflation. Fourteen rate-changing decisions in one hiking and one cutting cycle are little evidence.</li>
+<li><strong>Real rates.</strong> Between Nov 2025 and Oct 2026 the real lending rate fell 3.41 pp, mostly because inflation rose (4.46% to 7.32%); over Oct 2025 to Oct 2026 the CBR fell 0.50 pp and the lending rate 0.63 pp. This is arithmetic, not a causal split.</li>
+</ul>
+<p><strong>Hero number: 0.79 pp of lending-rate change per 1 pp of CBR change, mean lag 2.6 months (association).</strong></p>
+<h2>3. Sources and data provenance</h2>
+<p>All inputs are published CBK or KNBS series or notices. Extraction date for the CBK exports: 8 December 2026 (CBR decisions read from MPC releases 5 to 8 December 2026).</p>
+<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Publisher and table</th>
+<th>URL</th>
+<th>Extracted</th>
+<th>Licence note</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CBK, MPC press releases, reports and background decks</td>
+<td>https://centralbank.go.ke/communication-category/mpc-press-releases/ (one URL per row of the decision table)</td>
+<td>5-8 Dec 2026</td>
+<td>Public; no terms-of-use page found; All Rights Reserved footer; terms check pending; no documents copied</td>
+<td>28 decision rows (Jan 2022 start level to Oct 2026)</td>
+</tr>
+<tr>
+<td>CBK, Commercial banks weighted average rates</td>
+<td>https://centralbank.go.ke/statistics/commercial-banks-weighted-average-rates/</td>
+<td>8 Dec 2026</td>
+<td>As above; raw exports not republished</td>
+<td>58 months</td>
+</tr>
+<tr>
+<td>CBK, Inflation Rates (12-month, data from KNBS)</td>
+<td>https://www.centralbank.go.ke/inflation-rates/</td>
+<td>8 Dec 2026</td>
+<td>As above; KNBS footer also All Rights Reserved</td>
+<td>58 months</td>
+</tr>
+<tr>
+<td>CBK, Monetary and Finance Statistics, Depository Corporation Survey, "Private Sector*"</td>
+<td>https://www.centralbank.go.ke/statistics/monetary-finance-statistics/</td>
+<td>8 Dec 2026</td>
+<td>As above; levels not republished, only derived growth</td>
+<td>levels Jan 2021 to Sep 2026; 57 growth months</td>
+</tr>
+<tr>
+<td>CBK, Exchange Rate Statistics, period average, US dollar</td>
+<td>https://centralbank.go.ke/statistics/exchange-rate-statistics/</td>
+<td>8 Dec 2026</td>
+<td>As above</td>
+<td>58 months</td>
+</tr>
+<tr>
+<td>CBK, MPC press release, meeting of 9 December 2026 (postscript only)</td>
+<td>https://centralbank.go.ke/wp-content/uploads/comm_12749/MPC-Press-Release-Meeting-of-December-9-2026-1.pdf</td>
+<td>11 Dec 2026</td>
+<td>Public CBK publication; cited, not copied</td>
+<td>not used in any estimate</td>
+</tr>
+</tbody>
+</table></div>
+<p>Published with this project: the workbook, the brief and five charts. The workbook's Inputs sheet carries a source line naming the publisher, table and extraction date. The project's repository carries the monthly panel (58 rows: CBR, lending rate, 12-month inflation, credit growth, KES/USD) and the CBR decision table (28 rows) as small derived files with the source citations above; the raw exports stay private and are not republished. Credit growth is computed from the survey levels; the panel is complete for CBR, lending rate, inflation and KES/USD, and credit growth runs to Sep 2026 (Oct 2026 not published at extraction).</p>
+<ul>
+<li><strong>Inflation override.</strong> CBK's table swaps the 12-month and annual-average values for June 2024 (6.22 and 4.64). The KNBS June 2024 CPI release gives 4.6% (index 140.23 against 134.01), so 4.64 is used.</li>
+<li><strong>Credit series, by exact name.</strong> "IMF PROGRAMME BANKING SURVEY - AT CURRENT EXCHANGE RATE", section C Depository Corporation Survey, Domestic Credit, "Private Sector*" (KSh million). Growth from the levels reproduces the CBK MPC deck (Jan 2025: -2.9%; Sep 2026: 10.6%) and CBK Annual Report 2025/26 Tables 5.1 and 5.2 (June 2024, 2025 and 2026 levels of KSh 3,797.5, 3,880.9 and 4,290.6 billion; growth 2.2% and 10.6%). The wider Expanded survey series does not reproduce the deck (Jan 2025: -0.03%) and is a variant only.</li>
+<li><strong>Foreign-currency loans.</strong> About 24% of this credit (21.5% to 27.2% over Jan 2022 - Sep 2026) is resident foreign-currency loans, so exchange-rate moves change measured growth.</li>
+<li><strong>Lending-rate peak.</strong> The monthly data peak in Nov 2024 (17.22%); the Annual Report text says Oct 2024 (17.2%). The monthly data are cited.</li>
+<li><strong>Meeting days.</strong> The month and rate of every decision come from CBK documents; the day of the month for four 2025 meetings (Apr, Jun, Aug, Oct) comes from a secondary news site. Month-end series are not affected.</li>
+</ul>
+<h2>4. Method</h2>
+<ol>
+<li>Month-end CBR from the decision table (<code>step_fill_cbr</code>); real rate = nominal minus 12-month inflation (ex post), simple and exact (Fisher) forms.</li>
+<li>Unit and date checks before any estimate: percent not fractions, first-of-month dates, no gaps, plausible ranges (<code>validate_panel</code>); the pipeline refuses to estimate below 36 complete months.</li>
+<li><strong>Main model.</strong> Distributed lag: monthly change in the lending rate on the monthly CBR change at lags 0 to 6, Newey-West (HAC) errors with small-sample correction and t critical values, months Jan 2023 to Sep 2026 (n = 45; lags use 2022). The sum of the lag coefficients is the cumulative pass-through; the coefficient-weighted average lag is the timing.</li>
+<li><strong>Robustness.</strong> Lags 3 and 9; KES/USD change added as a control; sample ending Feb 2026; hikes and cuts separated; error-correction form for the long run.</li>
+<li><strong>Credit growth and inflation.</strong> Same distributed lag, plus local projections (change from the month before a CBR change to month t+h, per 1 pp), in three versions: raw, later CBR path held fixed, and also KES/USD change held fixed.</li>
+<li><strong>Event view</strong>: average change after each of the 14 rate-changing CBR decisions since Jan 2023 (10 cuts, 4 increases).</li>
+<li><strong>Excel model</strong> (Inputs, Calc, Events, Scenario, Charts) with live formulas, published as <code>kenya-policy-rate-monitor.xlsx</code>.</li>
+</ol>
+<p><strong>Sample period and lag structure.</strong> Monthly data, Jan 2023 to Sep 2026 (45 observations). The lending-rate change in month t is regressed on the CBR change in months t to t-6 (seven coefficients, which also draw on the Sep and Nov 2022 increases); Newey-West errors with three lags. Stated assumptions: linear relationship; any association plays out within six months; the CBR is the policy variable. Association only: there is no identification strategy, so nothing here shows that a rate change caused a lending-rate change.</p>
+<h2>5. Findings</h2>
+<p><strong>Policy path and lending rates (descriptive).</strong> The CBR rose 425 bp from 8.75% (Jan 2023) to 13.00% (Feb 2024) and fell 425 bp back to 8.75% (Feb 2026); it has been held at every meeting since (Apr, Jun, Aug, Oct 2026). The lending rate rose from 12.77% (Jan 2023) to a 17.22% peak in Nov 2024 (nine months after the CBR peak, three after the first cut) and was 14.37% in Oct 2026, 2.85 pp below the peak.</p>
+<p><strong>Main result.</strong> Cumulative pass-through 0.79 (95% CI 0.58 to 1.00), mean lag 2.6 months. Lag weights: 0: 0.01, 1: 0.20, 2: 0.27, 3: 0.14, 4: 0.02, 5: 0.09, 6: 0.06 (months after the decision).</p>
+<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Variant</th>
+<th>Cumulative per 1 pp</th>
+<th>95% CI</th>
+<th>Mean lag (months)</th>
+<th>n</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Main (lags 0-6)</td>
+<td>0.79</td>
+<td>0.58 to 1.00</td>
+<td>2.6</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Lags 0-3</td>
+<td>0.71</td>
+<td>0.53 to 0.88</td>
+<td>1.9</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Lags 0-9</td>
+<td>0.80</td>
+<td>0.57 to 1.02</td>
+<td>2.8</td>
+<td>45</td>
+</tr>
+<tr>
+<td>+ KES/USD controls</td>
+<td>0.78</td>
+<td>0.56 to 1.00</td>
+<td>2.9</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Sample to Feb 2026</td>
+<td>0.77</td>
+<td>0.55 to 0.99</td>
+<td>2.5</td>
+<td>38</td>
+</tr>
+<tr>
+<td>Increases only</td>
+<td>0.79</td>
+<td>0.54 to 1.05</td>
+<td>2.4</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Cuts only</td>
+<td>0.76</td>
+<td>0.22 to 1.29</td>
+<td>4.0</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Long run, error-correction (indicative)</td>
+<td>1.11</td>
+<td>0.46 to 1.77</td>
+<td>speed -0.059 per month</td>
+<td>45</td>
+</tr>
+</tbody>
+</table></div>
+<p>The result is stable across lag length, the exchange-rate control and the pre-2026 sample. Increases and cuts differ by 0.04 pp (p = 0.91); the interval for cuts is wide. The long-run estimate is above 1 but its interval includes 1 and the adjustment speed is slow, so it is indicative only.</p>
+<p><strong>Credit growth and inflation (weakest evidence).</strong> Distributed lag, six months: credit growth -2.17 (-3.74 to -0.60), mean lag 3.8 months; inflation -0.76 (-1.10 to -0.41), mean lag 3.6 months (per 1 pp CBR change, in pp of the outcome's monthly change). Local projections, per 1 pp:</p>
+<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Outcome, months after</th>
+<th>Raw</th>
+<th>Later CBR path held fixed</th>
+<th>+ KES/USD change held fixed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lending rate, +3</td>
+<td>0.59 (0.24 to 0.93)</td>
+<td>0.49 (0.20 to 0.77)</td>
+<td>0.47 (0.22 to 0.72)</td>
+</tr>
+<tr>
+<td>Lending rate, +6</td>
+<td>0.96 (0.25 to 1.67)</td>
+<td>0.42 (0.01 to 0.82)</td>
+<td>0.39 (0.12 to 0.66)</td>
+</tr>
+<tr>
+<td>Lending rate, +12</td>
+<td>1.83 (0.79 to 2.88)</td>
+<td>0.92 (0.66 to 1.18)</td>
+<td>0.69 (0.49 to 0.89)</td>
+</tr>
+<tr>
+<td>Credit growth, +3</td>
+<td>-2.72 (-4.55 to -0.89)</td>
+<td>-2.60 (-4.27 to -0.94)</td>
+<td>-1.73 (-2.90 to -0.55)</td>
+</tr>
+<tr>
+<td>Credit growth, +6</td>
+<td>-4.74 (-7.55 to -1.94)</td>
+<td>-4.23 (-6.90 to -1.56)</td>
+<td>-2.97 (-4.36 to -1.57)</td>
+</tr>
+<tr>
+<td>Credit growth, +12</td>
+<td>-9.15 (-13.37 to -4.92)</td>
+<td>-8.16 (-11.01 to -5.30)</td>
+<td>-4.60 (-6.35 to -2.84)</td>
+</tr>
+<tr>
+<td>Inflation, +3</td>
+<td>-0.89 (-1.38 to -0.41)</td>
+<td>-0.83 (-1.28 to -0.38)</td>
+<td>-0.77 (-1.44 to -0.11)</td>
+</tr>
+<tr>
+<td>Inflation, +6</td>
+<td>-1.64 (-2.39 to -0.90)</td>
+<td>-1.36 (-2.14 to -0.58)</td>
+<td>-1.27 (-2.20 to -0.35)</td>
+</tr>
+<tr>
+<td>Inflation, +12</td>
+<td>-2.75 (-4.05 to -1.46)</td>
+<td>-2.25 (-3.10 to -1.40)</td>
+<td>-1.63 (-2.51 to -0.75)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Reading: the raw 12-month lending-rate association (1.83) exceeds 1 because CBR changes came in runs, so later changes are included; holding the later path fixed gives 0.92, close to the main model. The credit-growth association is about half as large once the shilling's move is held fixed (-8.16 to -4.60 at 12 months), consistent with the foreign-currency loan share.</p>
+<p><strong>Event view (averages, not isolated effects).</strong> After 10 cuts the lending rate was lower by 0.46 pp at 3 months, 0.84 pp at 6 months and 1.46 pp at 12 months (8 events with 12 months of data); after 4 increases it was higher by 1.07, 1.60 and 2.63 pp. These averages include the later moves that followed (derived tables are held with the project files).</p>
+<p><strong>Real rates.</strong> Real CBR (exact) 4.59% (Nov 2025) to 1.33% (Oct 2026), a fall of 3.25 pp; real lending rate 9.98% to 6.57%. On the simple basis the real CBR fell 3.36 pp, of which 0.50 pp is the nominal cut and 2.86 pp the rise in inflation (an arithmetic split, not a causal one).</p>
+<p><strong>Scenario (conditional, not a forecast).</strong> A further 25 bp cut would be associated with about 0.20 pp lower lending rates over six months (95% band 0.14 to 0.25 pp); a 50 bp cut about 0.39 pp. The Excel <code>Scenario</code> sheet computes this by month from the lag weights.</p>
+<p><strong>Structural changes that overlap the sample (CBK Annual Report 2025/26).</strong> Corridor around the CBR narrowed from +/-75 bp to +/-50 bp (Feb 2026); the revised Risk-Based Credit Pricing Model, announced Aug 2025, became fully operational in Mar 2026 and is intended by CBK to strengthen pass-through to lending rates.</p>
+<h2>6. Validation</h2>
+<ul>
+<li><strong>Second-method recomputation of the pass-through figures.</strong> Every figure in the proof strip and the robustness table (main model, lags 3 and 9, exchange-rate control, sample to Feb 2026, increases and cuts, error-correction long run), the seven lag weights and the event-view averages were recomputed from the raw files with plain least squares and a hand-written Newey-West covariance, and agree with statsmodels to 1e-6 (45 comparisons, <code>qa_from_raw.py</code>). The main model is also checked in <code>qa_regression_check.py</code> from the published panel.</li>
+<li><strong>Headline arithmetic.</strong> 20 descriptive figures (policy-rate and lending-rate changes, real rates, lending-rate peak, credit growth, highest inflation) recomputed from the raw CBK files and the decision table with Decimal arithmetic; all 20 match (<code>qa_recompute.py</code>).</li>
+<li><strong>Data against published figures.</strong> Credit growth matches the MPC deck and the Annual Report; earlier page readings of 13 lending-rate points matched the CBK export in 11 cases and the export replaced two (Apr and Jun 2026).</li>
+<li><strong>Not separately recomputed.</strong> The credit-growth and inflation distributed-lag and local-projection estimates were computed with statsmodels only.</li>
+<li>Tests, the Excel-versus-Python comparison and the estimator checks on simulated data are described under "Check results" below.</li>
+</ul>
+<p><strong>Diagnostics (main model).</strong> Durbin-Watson 1.48; Breusch-Godfrey p = 0.086; Breusch-Pagan p = 0.804; Jarque-Bera p = 0.021 (residuals not normal, so intervals are approximate); maximum VIF 1.38. Unit-root tests are borderline (lending rate level p = 0.086, first difference p = 0.073).</p>
+<h3>Check results</h3>
+<p>Linux, Python 3.12.3 with pandas 3.0.6, numpy 2.5.4, statsmodels 0.15.0, scipy 1.18.1 and openpyxl 3.1.5.</p>
+<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unit and pipeline tests (<code>pytest -q</code>)</td>
+<td>23 collected, 23 passed (5.92s), re-run 14 Dec 2026 from a clean copy of the whole project</td>
+<td>the project's working folder (the test file needs the cleaned source files and raw exports, so it is not part of the published code)</td>
+</tr>
+<tr>
+<td>Published code and the two small input tables alone, from a clean copy</td>
+<td><code>run_analysis.py</code>, <code>descriptive_checks.py</code>, <code>qa_regression_check.py</code> (PASS), <code>make_charts.py</code>, <code>build_workbook.py</code> and <code>make_brief_pdf.py</code> all ran; <code>results_summary.json</code> and four derived CSVs came out identical to the published ones; 30 files in <code>outputs/</code></td>
+<td>the published code</td>
+</tr>
+<tr>
+<td>Headline figures recomputed from raw files (Decimal arithmetic)</td>
+<td>20 of 20 match: policy-rate and lending-rate changes, real rates, lending-rate peak, credit growth (read straight from the raw survey file), highest inflation</td>
+<td><code>qa_recompute.py</code></td>
+</tr>
+<tr>
+<td>Pass-through figures recomputed from raw files (plain least squares, hand-written Newey-West)</td>
+<td>45 of 45 comparisons agree with statsmodels to 1e-6: main model, lags 3 and 9, exchange-rate control, sample to Feb 2026, increases, cuts, hike-minus-cut difference and p-value, error-correction long run, seven lag weights, event-view averages</td>
+<td><code>qa_from_raw.py</code></td>
+</tr>
+<tr>
+<td>Main model recomputed from the published panel</td>
+<td>PASS (cumulative 0.785790, interval 0.575614 to 0.995966, mean lag 2.614145, n = 45)</td>
+<td><code>qa_regression_check.py</code></td>
+</tr>
+<tr>
+<td>Excel against Python</td>
+<td>879 formulas, 0 errors after a LibreOffice recalculation; largest difference between workbook and Python columns 5.0e-14; 14 events and the scenario sheet agree</td>
+<td><code>kenya-policy-rate-monitor.xlsx</code></td>
+</tr>
+<tr>
+<td>Workbook rebuilt with the source line (14 Dec 2026)</td>
+<td>879 formulas, 0 errors after recalculation; every other cell, formula and stored value identical to the earlier workbook; Excel-versus-Python output identical</td>
+<td><code>kenya-policy-rate-monitor.xlsx</code>, <code>check_workbook_parity.py</code></td>
+</tr>
+<tr>
+<td>Charts and brief rebuilt (14 Dec 2026)</td>
+<td>Value labels, axis-start notes and source footers added; no plotted value changed. The brief's text differs from the earlier version only in its last line. Every label added to the CBR path, CBR-versus-lending and real-rates charts re-derived from the raw files: all match</td>
+<td><code>make_charts.py</code>, <code>make_brief_pdf.py</code></td>
+</tr>
+<tr>
+<td>Latest figures against the CBK release of 9 Dec 2026</td>
+<td>October 2026 lending rate 14.37 and inflation 7.32 agree, after rounding, with the release's 14.4 and 7.3</td>
+<td>postscript below</td>
+</tr>
+</tbody>
+</table></div>
+<p>The second-method scripts read the raw CBK exports and the decision table (a transcription of MPC releases). The raw exports are not republished, so <code>qa_recompute.py</code> and <code>qa_from_raw.py</code> can be read but not run from the published code alone.</p>
+<h3>Estimator tests on simulated data (Synthetic)</h3>
+<p>All data in this part is Synthetic. No Kenyan result rests on it and no simulated file is published.</p>
+<ul>
+<li>300 SYNTHETIC panels with a known cumulative effect of 0.60: mean estimate 0.5995, bias -0.0005, standard deviation of estimates 0.0541, coverage of the 95% interval 0.880 (0.833 before the small-sample correction was added).</li>
+<li>With the noise switched off the estimator recovers the known lag weights to 1e-8; the local-projection, increase-and-cut and error-correction estimators each recover a known effect in tests.</li>
+<li>A SYNTHETIC workbook (705 formulas, 0 errors after recalculation) matches Python to the same tolerance as the real workbook.</li>
+</ul>
+<h2>7. Limitations</h2>
+<ul>
+<li><strong>Small sample.</strong> 45 months and 14 rate-changing decisions (4 increases, 10 cuts) in one hiking and one cutting cycle; the lags also draw on two 2022 increases. The credit and inflation estimates rest on this and are the weakest evidence here: read them as associations.</li>
+<li><strong>Association only.</strong> The MPC reacts to inflation and credit, rate changes came in runs, and other shocks overlap (the 2024 shilling swing, fuel and food prices, fiscal changes). The inflation estimate mixes policy with mean reversion after the 2022 shock. Nothing in this project shows that a rate change caused a change in lending rates, credit or inflation.</li>
+<li><strong>Approximate intervals.</strong> Residuals are not normal (Jarque-Bera p = 0.021), unit-root tests are borderline, and the intervals use Newey-West errors from 45 observations, so the 95% intervals are approximate.</li>
+<li><strong>Credit series.</strong> About 24% of private-sector credit is foreign-currency loans (21.5% to 27.2% over the sample), so measured growth depends on the exchange rate; growth is a year-on-year change at current exchange rates; Oct 2026 was not published at extraction.</li>
+<li><strong>Structural change.</strong> The corridor narrowing (Feb 2026) and the revised credit pricing model (Mar 2026) overlap the last months; the sample ending Feb 2026 gives 0.77.</li>
+<li><strong>Weighted-average lending rate</strong> mixes loan types and changes with the loan book. <strong>Real rates</strong> use ex-post headline inflation as the expectation proxy.</li>
+<li><strong>Data terms.</strong> No CBK or KNBS terms-of-use page was found and both sites state All Rights Reserved; a terms check is pending. Raw exports and the source workbooks are not republished. The published Excel workbook does carry the monthly CBR, lending-rate, inflation, credit-growth and KES/USD series in its Inputs sheet, and the monthly panel in the repository carries the same columns.</li>
+<li><strong>Decision table.</strong> It is a transcription of MPC releases, not a download; four 2025 meeting days come from a secondary site (section 3).</li>
+</ul>
+<h3>Not checked, or only partly</h3>
+<ul>
+<li>The credit-growth and inflation distributed-lag and local-projection estimates were computed with statsmodels and not separately recomputed.</li>
+<li>The CBR decision table is a transcription of CBK documents. The month and rate of every decision come from CBK; the day of the month for four 2025 meetings (Apr, Jun, Aug, Oct) comes from a secondary news site. Month-end series do not depend on those days.</li>
+<li>Annual Report 2025/26 Tables 5.1 and 5.2 were read in a nine-page extract; they were not re-read in the full PDF on 11 Dec 2026. The report's address and the 9 December 2026 press release were confirmed on 11 Dec 2026 (the release was opened and read). The other cited pages were read during the 8 to 9 Dec build and were not re-opened on 11 Dec.</li>
+<li>Data terms: no CBK or KNBS terms-of-use page exists and both sites say All Rights Reserved; a terms check is pending. Raw exports and the source workbooks are not republished; the published Excel workbook carries the monthly series as published in its Inputs sheet, and the repository's monthly panel carries the same columns.</li>
+<li>Association only: no check here tests for cause.</li>
+</ul>
+<h3>Never run</h3>
+<ul>
+<li><strong>The Windows PowerShell commands</strong> in the Reproduce section below were written and read but never run on Windows. The same steps ran on Linux.</li>
+<li><strong>Power Query scripts, DAX measures and a Power BI specification</strong> were drafted but never run or opened in Power BI Desktop. No <code>.pbix</code> file exists and no Power BI dashboard is claimed. The drafts are not published.</li>
+</ul>
+<h2>8. Real-life references</h2>
+<ul>
+<li><strong>CBK MPC statements, background decks and Annual Report 2025/26:</strong> the institution's own account of the rate path, the corridor change (Feb 2026), the revised credit pricing model (Mar 2026) and credit growth; the 9 December 2026 release is cited in the postscript.</li>
+<li><strong>IMF Working Paper 19/119 (Do Interest Rate Controls Work? Evidence from Kenya):</strong> finds the 2016 rate caps reduced the signalling effect of monetary policy; context for transmission.</li>
+<li><strong>IMF Working Paper 16/120:</strong> volatility transmission along the yield curve in Kenya.</li>
+<li><strong>Musimbi, Njaramba and Maingi (2023):</strong> error-correction estimates of CBR pass-through to lending rates on 2010-2021 quarterly data with incomplete pass-through; this project's monthly 2023-2026 window and method differ, so results are not directly comparable.</li>
+<li><strong>Real-world analogue:</strong> Kenya Bankers Association Research Note 6 of 2024, industry analysis of policy-rate signals, lending rates and credit growth.</li>
+</ul>
+<p>Full list with links:</p>
+<ul>
+<li>CBK, MPC press release, meeting of 9 December 2026. https://centralbank.go.ke/wp-content/uploads/comm_12749/MPC-Press-Release-Meeting-of-December-9-2026-1.pdf</li>
+<li>CBK, MPC Meeting Background Information, 8 October 2026. https://www.centralbank.go.ke/uploads/presentations/176615266_Monetary%20Policy%20Committee%20Meeting%20Background%20Data%20-%20October%202026.pdf</li>
+<li>CBK, MPC press release, meeting of 9 June 2026. https://www.centralbank.go.ke/uploads/mpc_press_release/897442093_MPC%20Press%20Release%20-%20Meeting%20of%20June%209%202025.pdf</li>
+<li>CBK, MPC press release, meeting of 9 December 2025. https://www.centralbank.go.ke/uploads/mpc_press_release/1156181278_MPC Press Release - Meeting of December 9 2025.pdf</li>
+<li>CBK, 31st MPC Report, October 2023. https://www.centralbank.go.ke/uploads/monetary_policy_reports/863421501_31st%20MPC%20Report%20October%202023.pdf</li>
+<li>CBK, Annual Report and Financial Statements 2025/26, monetary policy chapter and Tables 5.1 and 5.2. https://www.centralbank.go.ke/uploads/cbk_annual_reports/1569079848_2026%20Annual%20Report.pdf</li>
+<li>Monetary Policy Statement as tabled in Parliament (framework adopted August 2023). https://libraryir.parliament.go.ke/bitstreams/6d714639-bf54-4d9e-9cb4-116cc2c29d61/download</li>
+<li>IMF Working Paper 19/119, Do Interest Rate Controls Work? Evidence from Kenya. https://www.imf.org/en/publications/wp/issues/2019/05/31/do-interest-rate-controls-work-evidence-from-kenya-46877</li>
+<li>IMF Working Paper 16/120, Monetary Policy Implementation and Volatility Transmission along the Yield Curve: The Case of Kenya. https://www.imf.org/en/publications/wp/issues/2016/12/31/monetary-policy-implementation-and-volatility-transmission-along-the-yield-curve-the-case-of-43995</li>
+<li>Musimbi, Njaramba and Maingi (2023), Central Bank Rate Pass-Through Effects on Kenya's Lending Rate, Research Journal of Business and Finance 2(2). https://ajol.info/index.php/rjbf/article/view/261066</li>
+<li>Kenya Bankers Association, Research Note 6 of 2024 (industry analysis of rate signalling and credit growth). https://www.kba.co.ke/wp-content/uploads/2024/11/Research-Note-6-of-2024.pdf</li>
+</ul>
+<h2>9. Reproduce</h2>
+<p>The code is published in the project's repository, together with the monthly panel (58 rows) and the CBR decision table (28 rows) as small derived files with source citations. Raw exports stay private. The steps below ran on Linux with Python 3.12; the Windows PowerShell form of the same steps was written and read but has not been run on Windows. They are described rather than pasted because the exact commands depend on where the files sit in the repository.</p>
+<ol>
+<li>Install Python 3.11 or later. In a clean folder holding the repository's code and the two small input files, create a virtual environment and install the packages listed in <code>requirements.txt</code>.</li>
+<li>Run <code>run_analysis.py</code>. It reads the monthly panel and the CBR decision table, both described in section 3, and writes the results file (<code>results_summary.json</code>), the diagnostics and the derived tables. The 0.79 estimate and the range of 0.71 to 0.80 (proof-strip figures 1 and 2) come from this results file.</li>
+<li>Run <code>qa_regression_check.py</code>. Expect <code>RESULT: PASS</code>, with cumulative 0.785790, interval 0.575614 to 0.995966, mean lag 2.614145 and n = 45. This recomputes figure 1 from the panel with hand-written least squares and Newey-West errors.</li>
+<li>Run <code>descriptive_checks.py</code>, <code>make_charts.py</code>, <code>build_workbook.py</code> and <code>make_brief_pdf.py</code> to rebuild the descriptive tables, the charts, the workbook and the brief.</li>
+<li>For the second-method recomputation of figures 1 to 3 from raw files, run <code>qa_from_raw.py</code> (expect 45 of 45 comparisons and <code>RESULT: PASS</code>) and <code>qa_recompute.py</code> (expect 20 OK lines and <code>RESULT: PASS</code>). They read the raw CBK exports, which are not republished: download the same tables from the sources in section 3 and place them where the first lines of each script say.</li>
+</ol>
+<h2>Postscript: as at 9 December 2026</h2>
+<p>The CBK Monetary Policy Committee held the Central Bank Rate at 8.75% at its meeting on 9 December 2026, the fifth consecutive hold since the cut to 8.75% in February 2026, and said it will meet again in February 2027 (CBK press release of 9 December 2026, read 11 December 2026). The same release gives November 2026 inflation of 7.6% (7.3% in October) and an average commercial-bank lending rate of 14.3% in November (14.4% in October); the October values agree, after rounding, with the 7.32% and 14.37% used in this project. These months fall after the estimation sample (credit growth ends Sep 2026; lending rate and inflation end Oct 2026), and no result, chart or table in this project was recomputed or changed.</p><p class="note">The source data are licensed. This page shows derived aggregates only, no record-level data.</p><p><a href="index.html">Back to the project</a></p></article></div></main>
+<footer class="site" id="contact"><div class="wrap">
+<p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
+<p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
+<p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
+<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

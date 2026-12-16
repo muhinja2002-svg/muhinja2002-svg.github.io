@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SACCO Loan Loss Model: IFRS 9 Expected Credit Loss</title>
+<meta name="description" content="An Excel and Python model that estimates expected credit loss for a SACCO loan book under rate and inflation shocks, with arrears roll rates and checks.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://muhinja2002-svg.github.io/projects/sacco-expected-credit-loss-model/">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<meta property="og:site_name" content="Rawlings Muhinja">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SACCO Loan Loss Model: IFRS 9 Expected Credit Loss">
+<meta property="og:description" content="An Excel and Python model that estimates expected credit loss for a SACCO loan book under rate and inflation shocks, with arrears roll rates and checks.">
+<meta property="og:url" content="https://muhinja2002-svg.github.io/projects/sacco-expected-credit-loss-model/">
+<meta property="og:image" content="https://muhinja2002-svg.github.io/og-sacco-expected-credit-loss-model.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A loan-loss model for a deposit-taking SACCO: 2.8%">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SACCO Loan Loss Model: IFRS 9 Expected Credit Loss">
+<meta name="twitter:description" content="An Excel and Python model that estimates expected credit loss for a SACCO loan book under rate and inflation shocks, with arrears roll rates and checks.">
+<meta name="twitter:image" content="https://muhinja2002-svg.github.io/og-sacco-expected-credit-loss-model.png">
+<meta name="twitter:image:alt" content="A loan-loss model for a deposit-taking SACCO: 2.8%">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A loan-loss model for a deposit-taking SACCO", "description": "An Excel and Python model that estimates expected credit loss for a SACCO loan book under rate and inflation shocks, with arrears roll rates and checks.", "url": "https://muhinja2002-svg.github.io/projects/sacco-expected-credit-loss-model/", "inLanguage": "en", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Rawlings Muhinja", "url": "https://muhinja2002-svg.github.io/"}, "image": "https://muhinja2002-svg.github.io/og-sacco-expected-credit-loss-model.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://muhinja2002-svg.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://muhinja2002-svg.github.io/projects.html"}, {"@type": "ListItem", "position": 3, "name": "A loan-loss model for a deposit-taking SACCO", "item": "https://muhinja2002-svg.github.io/projects/sacco-expected-credit-loss-model/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../../index.html">Rawlings Muhinja</a>
+<nav class="main" aria-label="Main"><ul>
+<li><a href="../../projects.html" aria-current="page">Work</a></li>
+<li><a href="../../skills.html">Skills</a></li>
+<li><a href="../../hire.html">Hire</a></li>
+<li><a href="../../about.html">About</a></li>
+<li><a href="../../writing.html">Writing</a></li>
+<li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
+</ul></nav></div></header>
+<main id="main">
+<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / SACCO Loan Loss Model: IFRS 9 Expected Credit Loss</p>
+<article class="article prose" style="max-width:48rem"><h1>A loan-loss model for a deposit-taking SACCO</h1><ul class="tags"><li class="tag syn">Synthetic data</li></ul></article>
+<div style="max-width:60rem"><div class="proofstrip" role="list" aria-label="Three headline figures"><div role="listitem"><div class="v">2.8%</div><div class="l">Probability-weighted expected credit loss as a share of loans outstanding</div></div><div role="listitem"><div class="v">3.7 against 4.0</div><div class="u">% predicted against % actual</div><div class="l">Back-test of the 12-month default rate for current loans, predicted against actual (2025)</div></div><div role="listitem"><div class="v">4.5%</div><div class="l">Expected credit loss in the severe scenario as a share of loans outstanding (baseline 2.3%)</div></div></div></div>
+<article class="article" style="max-width:48rem"><h2>Outcome</h2>
+<p>A working model that shows a savings and credit co-operative (SACCO) how much to set aside for loan losses, and how that amount grows if interest rates and inflation rise.</p>
+<h2>Who this is for</h2>
+<p>Credit committees, risk officers and finance managers at SACCOs and small lenders that must estimate expected credit losses under IFRS 9, the international accounting standard for loan-loss provisions.</p>
+<h2>The problem</h2>
+<p>Late loans rarely stay put. A loan a month behind is more likely to slide towards default than to recover, yet provisions are often set from one reporting-date snapshot. A committee needs to see how quickly arrears move between stages and what a rise in the Central Bank Rate would cost.</p>
+<h2>What was delivered</h2>
+<ul>
+<li>An Excel model with 34,581 live formulas. It returns expected credit loss (ECL) by loan stage under baseline, adverse and severe scenarios, and accepts any custom rate and inflation shock.</li>
+<li>Arrears tracking: late-payment stages, monthly roll rates and portfolio at risk (PAR) by loan vintage.</li>
+<li>The same calculation in Python, portable SQL queries, and an assumptions register that marks every input as published, estimated or assumed.</li>
+</ul>
+<h2>Proof</h2>
+<ul>
+<li><strong>2.8%</strong>: probability-weighted expected loss as a share of KSh 1,267.9 million of loans outstanding (KSh 35.0 million).</li>
+<li><strong>3.7% predicted, 4.0% actual</strong>: back-test of the 12-month default rate for loans that were current, fitted on 2023 to 2024 and judged on 2025.</li>
+<li><strong>4.5%</strong>: expected loss in the severe scenario, against 2.3% at baseline.</li>
+</ul>
+<figure><img src="assets/sacco-expected-credit-loss-by-scenario.png" alt="Stacked bar chart of expected credit loss in KSh million by loan stage for the baseline, adverse and severe scenarios. Totals are 29.0, 39.6 and 56.5, and most of the baseline loss sits in Stage 3." loading="lazy" width="1260" height="840"><figcaption>Expected credit loss rises from KSh 29.0 million at baseline to KSh 56.5 million in the severe scenario. Synthetic: constructed loan book.</figcaption></figure>
+<h2>How it was checked</h2>
+<p>The Excel results were recomputed in Python and again by a separate pure-Python calculation; the totals agree to rounding. The default-rate model was fitted on 2023 to 2024 and judged on 2025, and a regression recovered the sensitivities built into the data. Automated tests cover the staging rules and hand-worked loans. The steps to repeat each figure are on <a href="verify.html">How this was verified</a>.</p>
+<h2>Limits</h2>
+<p>The loan book is constructed, so the results show the method, not any real SACCO's position. The size of the rate effect, the loss rates on unsecured loans and the scenario shocks are assumptions, and the back-test benefits from the rate effect being built into the data. This is a modelling exercise, not an audit, compliance result or regulatory submission, and it does not estimate recoveries.</p>
+<h2>Note on data</h2>
+<p>Figures come from a constructed loan book calibrated to the arrears ratios published by the SACCO Societies Regulatory Authority (SASRA), so the checks can be measured against known answers.</p>
+<h2>Next step</h2>
+<p>To discuss credit-loss modelling or arrears monitoring for a lender, email muhinja2002@gmail.com with a short description of the loan book. Rawlings Muhinja | Independent Financial Analysis</p><h2>More charts</h2><figure><img src="assets/sacco-arrears-roll-rates.png" alt="Heat map of the share of loans that move between arrears stages from one month-end to the next. Loans that are current stay current 94.1% of the time; loans 90 or more days late stay there 91.2% of the time." loading="lazy" width="1290" height="885"><figcaption>Late loans tend to keep sliding: 49.4% of loans 30-59 days late reach 60-89 days the next month. Synthetic: constructed loan book.</figcaption></figure><figure><img src="assets/sacco-simulated-arrears-vs-published-ratios.png" alt="Line chart from 2023 to 2025 of the simulated non-performing loan ratio and the 90-day portfolio at risk, with two red dots marking the published SASRA ratios of 8.56% at December 2024 and 6.36% at December 2025." loading="lazy" width="1290" height="795"><figcaption>The simulated book lands close to both published ratios (8.70% and 6.32%). Synthetic: constructed loan book.</figcaption></figure>
+<ul class="dl"><li><a class="btn ghost" href="assets/sacco-expected-credit-loss-model.xlsx">Excel model (34,581 formulas)</a></li><li><a class="btn ghost" href="sacco-loss-model-code.zip">Code and tests (zip)</a></li><li><a class="btn" href="verify.html">How this was verified</a></li></ul>
+</article></div></main>
+<footer class="site" id="contact"><div class="wrap">
+<p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
+<p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
+<p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
+<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

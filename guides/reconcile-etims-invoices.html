@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconcile eTIMS purchase invoices | Rawlings Muhinja</title>
+<meta name="description" content="A repeatable method for comparing your purchase ledger with the eTIMS and TIMS purchase invoices KRA lists for your PIN, using KRA&#x27;s own published rules.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://muhinja2002-svg.github.io/guides/reconcile-etims-invoices.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<meta property="og:site_name" content="Rawlings Muhinja">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reconcile eTIMS purchase invoices | Rawlings Muhinja">
+<meta property="og:description" content="A repeatable method for comparing your purchase ledger with the eTIMS and TIMS purchase invoices KRA lists for your PIN, using KRA&#x27;s own published rules.">
+<meta property="og:url" content="https://muhinja2002-svg.github.io/guides/reconcile-etims-invoices.html">
+<meta property="og:image" content="https://muhinja2002-svg.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rawlings Muhinja: Financial and data analyst: reconciliation, credit risk, Excel, SQL and Python">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reconcile eTIMS purchase invoices | Rawlings Muhinja">
+<meta name="twitter:description" content="A repeatable method for comparing your purchase ledger with the eTIMS and TIMS purchase invoices KRA lists for your PIN, using KRA&#x27;s own published rules.">
+<meta name="twitter:image" content="https://muhinja2002-svg.github.io/og-image.png">
+<meta name="twitter:image:alt" content="Rawlings Muhinja: Financial and data analyst: reconciliation, credit risk, Excel, SQL and Python">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Rawlings Muhinja</a>
+<nav class="main" aria-label="Main"><ul>
+<li><a href="../projects.html">Work</a></li>
+<li><a href="../skills.html">Skills</a></li>
+<li><a href="../hire.html">Hire</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../writing.html">Writing</a></li>
+<li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
+</ul></nav></div></header>
+<main id="main">
+<div class="wrap"><p class="crumb"><a href="../guides.html">Guides</a> / Reconciling eTIMS purchase invoices to your purchase ledger</p>
+<article class="article" style="max-width:48rem"><h1>Reconciling eTIMS purchase invoices to your purchase ledger</h1>
+<p class="guide-meta">Last reviewed 14 December 2026. Written by Rawlings Muhinja.</p>
+<p class="note">This guide describes a way to compare records. It is not tax advice, it does not say what you may claim, and it is not a compliance result. Rules change: check the sources below, and ask KRA or a registered tax agent about your own case.</p>
+<h2>What this guide covers</h2>
+<p>A VAT-registered business records purchase invoices in its own ledger. KRA builds a list of purchase invoices from what suppliers transmitted through TIMS or eTIMS. The two lists should agree. This guide shows how to compare them and how to describe the differences.</p>
+<p>It covers local purchases only. It does not cover imports, digital service suppliers or sales.</p>
+<h2>What KRA says</h2>
+<p>This section summarises KRA's own pages, listed under Sources. Nothing here is my reading of the law.</p>
+<ul>
+<li>KRA pre-fills the VAT return with information from iTax, TIMS, eTIMS and the customs business systems. VAT-registered taxpayers are expected to issue or ask for electronic tax invoices, make sure the details are transmitted, and check and confirm their auto-populated return.</li>
+<li>The purchase values in the return update daily as suppliers transmit more invoices for the period. KRA advises downloading the most recent return before filing.</li>
+<li>KRA gives three likely reasons for a purchase missing from the list: the supplier did not transmit the invoice, the supplier transmitted it without the buyer's PIN, or the purchase is from a supplier who is not VAT-registered.</li>
+<li>KRA says only valid invoices transmitted with the buyer's PIN can be claimed in the VAT return under purchases. If the PIN was captured wrongly or left off, KRA says the seller issues a credit note to reverse the sale and then reissues the invoice with the correct PIN.</li>
+<li>In the purchase CSV files, KRA says the PIN, invoice date, invoice number and customs entry number cannot be amended, and the taxable value cannot be adjusted upward. KRA also says it is not mandatory to claim every pre-populated purchase.</li>
+<li>KRA says credit notes must be declared under purchases in the return.</li>
+<li>Invoice numbers in the CSV files start with a pipe character. KRA says this stops leading zeros from being cut off, and that the pipe disappears when the file is imported.</li>
+<li>KRA's invoice checker and the QR code on an invoice show whether an invoice was transmitted. KRA says the checker now shows the type of invoice, the date of transmission and the buyer's name as per the PIN the seller captured.</li>
+<li>KRA says input tax cannot be claimed from a supplier on its VAT special table until that supplier is removed from it.</li>
+</ul>
+<p><strong>Where KRA's wording differs.</strong> The FAQ page says late-transmitted purchases can be claimed in later periods within 6 months from the invoice date. Section 3(a) of the PDF also says within 6 months of the invoice date, but section 3(g) says within 6 months after the end of the tax period in which the supply took place. These are not the same, and I have not resolved the difference. Ask KRA or a registered tax agent which one applies to your case before you rely on either.</p>
+<h2>The method</h2>
+<ol>
+<li><strong>Fix the scope.</strong> Choose one VAT period and one currency. Write down which ledger accounts count as VAT purchases. Download the KRA purchase list for the same period, and put the download date in the file name, because the list changes daily.</li>
+<li><strong>Make the keys comparable.</strong> Supplier PIN: trim spaces and use capitals. Invoice number: remove the leading pipe, trim spaces and keep it as text so leading zeros survive. Date: convert both sides to real dates. Amounts: round to two decimals.</li>
+<li><strong>Match in passes.</strong> Pass 1: supplier PIN plus invoice number. Pass 2, on what is left: supplier PIN plus date plus taxable amount. Pass 3: amount alone, as a list of candidates for a person to check. Never accept pass 3 automatically.</li>
+<li><strong>Label what is left.</strong> Use plain labels: matched, in ledger and not in KRA list, in KRA list and not in ledger, amount differs, date differs, credit note not matched.</li>
+<li><strong>Report counts and amounts per label, and keep the working.</strong> For each line in the ledger and not in the KRA list, note what you did: asked the supplier, checked the invoice with KRA's invoice checker, or left it open. Write "did not match" or "could not be verified". Do not write a reason you have not confirmed.</li>
+<li><strong>Decide nothing about claims in this file.</strong> Whether an invoice can be claimed is a question for KRA or a registered tax agent.</li>
+</ol>
+<h2>A worked example (Synthetic)</h2>
+<p>The invoices below are made up for this guide. The code does pass 1 and the labelling in step 4.</p>
+<pre><code class="language-python">import pandas as pd
+
+# Synthetic example: made up for this guide, not real invoices.
+ledger = pd.DataFrame({
+    &quot;supplier_pin&quot;: [&quot;SUP-A&quot;, &quot;SUP-A&quot;, &quot;SUP-B&quot;, &quot;SUP-C&quot;, &quot;SUP-D&quot;],
+    &quot;invoice_no&quot;:   [&quot;INV-001&quot;, &quot;INV-002&quot;, &quot;0007&quot;, &quot;B-55&quot;, &quot;C-9&quot;],
+    &quot;date&quot;:         [&quot;2026-10-03&quot;, &quot;2026-10-12&quot;, &quot;2026-10-15&quot;, &quot;2026-10-20&quot;, &quot;2026-10-28&quot;],
+    &quot;taxable&quot;:      [10000.00, 2500.00, 8000.00, 4000.00, 1200.00],
+})
+kra = pd.DataFrame({
+    &quot;supplier_pin&quot;: [&quot;SUP-A&quot;, &quot;SUP-B&quot;, &quot;SUP-C&quot;, &quot;SUP-E&quot;],
+    &quot;invoice_no&quot;:   [&quot;|INV-001&quot;, &quot;|0007&quot;, &quot;|B-55&quot;, &quot;|X-1&quot;],
+    &quot;date&quot;:         [&quot;2026-10-03&quot;, &quot;2026-10-15&quot;, &quot;2026-10-21&quot;, &quot;2026-10-30&quot;],
+    &quot;taxable&quot;:      [10000.00, 8000.00, 4000.00, 900.00],
+})
+
+def prepare(df):
+    out = df.copy()
+    out[&quot;pin&quot;] = out[&quot;supplier_pin&quot;].str.strip().str.upper()
+    out[&quot;inv&quot;] = out[&quot;invoice_no&quot;].astype(str).str.strip().str.lstrip(&quot;|&quot;).str.upper()
+    out[&quot;date&quot;] = pd.to_datetime(out[&quot;date&quot;])
+    out[&quot;taxable&quot;] = out[&quot;taxable&quot;].round(2)
+    return out
+
+a, b = prepare(ledger), prepare(kra)
+m = a.merge(b, on=[&quot;pin&quot;, &quot;inv&quot;], how=&quot;outer&quot;, suffixes=(&quot;_ledger&quot;, &quot;_kra&quot;), indicator=True)
+
+def label(r):
+    if r[&quot;_merge&quot;] == &quot;left_only&quot;:
+        return &quot;in ledger, not in KRA list&quot;
+    if r[&quot;_merge&quot;] == &quot;right_only&quot;:
+        return &quot;in KRA list, not in ledger&quot;
+    if r[&quot;taxable_ledger&quot;] != r[&quot;taxable_kra&quot;]:
+        return &quot;amount differs&quot;
+    if r[&quot;date_ledger&quot;] != r[&quot;date_kra&quot;]:
+        return &quot;date differs&quot;
+    return &quot;matched&quot;
+
+m[&quot;status&quot;] = m.apply(label, axis=1)
+print(m[[&quot;pin&quot;, &quot;inv&quot;, &quot;status&quot;]].to_string(index=False))
+print(m[&quot;status&quot;].value_counts().to_string())
+</code></pre>
+<p>Output:</p>
+<pre><code class="language-text">  pin     inv                     status
+SUP-A INV-001                    matched
+SUP-A INV-002 in ledger, not in KRA list
+SUP-B    0007                    matched
+SUP-C    B-55               date differs
+SUP-D     C-9 in ledger, not in KRA list
+SUP-E     X-1 in KRA list, not in ledger
+status
+matched                       2
+in ledger, not in KRA list    2
+date differs                  1
+in KRA list, not in ledger    1
+</code></pre>
+<p>Two invoices matched. One has the same supplier, number and amount but a different date, so it is labelled "date differs" and needs a person to look at both documents. Two ledger invoices are not in the KRA list, and one KRA line is not in the ledger. The code does not say why. That is the finding, and the next step is a conversation with the supplier or KRA.</p>
+<h2>Limits of this method</h2>
+<ul>
+<li>It compares two lists. It cannot tell you why they differ, and it does not tell you what you may claim.</li>
+<li>KRA's pages and systems change. Re-read the sources before each month's work. This guide was last reviewed on 14 December 2026.</li>
+<li>"Matched" means the key fields agree. It does not mean the invoice is valid.</li>
+<li>Passes 2 and 3 can match the wrong invoices when a supplier issues several invoices for the same amount.</li>
+</ul>
+<h2>Sources</h2><ul><li><a href="https://www.kra.go.ke/helping-tax-payers/faqs/the-vat-auto-populated-return">KRA FAQs: The VAT Auto-Populated Return</a>. Opened on 14 December 2026.</li><li><a href="https://www.kra.go.ke/images/publications/FAQS-FOR-THE-VAT-AUTOPOPULATED-RETURN-090724.pdf">KRA: Frequently Asked Questions on the Autopopulated VAT Return (PDF, file name ends 090724)</a>. Opened on 14 December 2026.</li></ul>
+<p><a href="../guides.html">All guides</a> · <a href="../hire.html">Hire me</a></p></article></div></main>
+<footer class="site" id="contact"><div class="wrap">
+<p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
+<p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
+<p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
+<nav aria-label="Roles and guides"><p><a href="../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../guides.html">Guides</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+</div></footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
