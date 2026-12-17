@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How this was verified: SaaS three-statement model and cas...</title>
+<meta name="description" content="Sources, method, recomputation steps and limits behind November close and cash runway for a subscription software company.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://muhinja2002-svg.github.io/projects/saas-fpa-pack-close-three-statements-runway/verify.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<meta property="og:site_name" content="Rawlings Muhinja">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How this was verified: SaaS three-statement model and cas...">
+<meta property="og:description" content="Sources, method, recomputation steps and limits behind November close and cash runway for a subscription software company.">
+<meta property="og:url" content="https://muhinja2002-svg.github.io/projects/saas-fpa-pack-close-three-statements-runway/verify.html">
+<meta property="og:image" content="https://muhinja2002-svg.github.io/og-saas-fpa-pack-close-three-statements-runway.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="November close and cash runway for a subscription software company">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How this was verified: SaaS three-statement model and cas...">
+<meta name="twitter:description" content="Sources, method, recomputation steps and limits behind November close and cash runway for a subscription software company.">
+<meta name="twitter:image" content="https://muhinja2002-svg.github.io/og-saas-fpa-pack-close-three-statements-runway.png">
+<meta name="twitter:image:alt" content="November close and cash runway for a subscription software company">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../../index.html">Rawlings Muhinja</a>
+<nav class="main" aria-label="Main"><ul>
+<li><a href="../../projects.html" aria-current="page">Work</a></li>
+<li><a href="../../skills.html">Skills</a></li>
+<li><a href="../../hire.html">Hire</a></li>
+<li><a href="../../about.html">About</a></li>
+<li><a href="../../writing.html">Writing</a></li>
+<li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
+</ul></nav></div></header>
+<main id="main">
+<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="index.html">November close and cash runway for a subscription software company</a></p>
+<article class="article" style="max-width:52rem"><p class="kicker">November close and cash runway for a subscription software company</p><h1>How this was verified</h1>
+<p><strong>Synthetic</strong></p>
+<h2>The question</h2>
+<p>What happened to cash, margin and runway against budget in November 2026, and why?</p>
+<h2>Answer</h2>
+<p>Cash was USD 829,862.52 at 30 November 2026. The operating loss was smaller than budgeted, mainly because hiring ran late. Runway is 16.7 months in the base case and 12.7 in the downside.</p>
+<h2>Data</h2>
+<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Record</th>
+<th>Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General ledger export lines</td>
+<td>781</td>
+</tr>
+<tr>
+<td>Customer invoices</td>
+<td>1,424</td>
+</tr>
+<tr>
+<td>Supplier bills</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Bank statement lines</td>
+<td>104</td>
+</tr>
+<tr>
+<td>Budget rows</td>
+<td>75</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Synthetic data: an invented company. The layouts imitate accounting software exports.</em></p>
+<h2>Method</h2>
+<ol>
+<li>Close September to November 2026 on an accrual basis, including revenue received in advance and released monthly.</li>
+<li>Reconcile the bank account to its statement each month.</li>
+<li>Compare actual with budget line by line. Flag differences of at least 5% and at least USD 1,000, and write a cause for each.</li>
+<li>Split the revenue difference into volume (how many customers), mix (which plans) and price.</li>
+<li>Forecast a linked income statement, balance sheet and cash flow for 12 months in a base case and a downside case.</li>
+<li>Recompute the main figures a second way and compare.</li>
+</ol>
+<h2>Check the three figures yourself</h2>
+<p>Open the <a href="assets/saas-three-statement-model-november-2026.xlsx">workbook</a> in Excel and type each formula into an empty cell on a new sheet.</p>
+<p><strong>Cash at 30 November 2026.</strong></p>
+<p><code>=SUMIFS(GL!J5:J785,GL!H5:H785,1000,GL!B5:B785,"&lt;="&amp;DATE(2026,11,30))-SUMIFS(GL!K5:K785,GL!H5:H785,1000,GL!B5:B785,"&lt;="&amp;DATE(2026,11,30))</code></p>
+<p>Result: 829,862.52.</p>
+<p><strong>Runway.</strong> The 12 forecast months, plus closing cash divided by the average monthly fall in cash over the last three of them. Base:</p>
+<p><code>=12+Scenarios!B30/((Scenarios!B27-Scenarios!B30)/3)</code></p>
+<p>Result: 16.7 months. Downside:</p>
+<p><code>=12+Scenarios!C30/((Scenarios!C27-Scenarios!C30)/3)</code></p>
+<p>Result: 12.7 months.</p>
+<p><strong>November operating result.</strong> Actual, from the ledger:</p>
+<p><code>=SUMIFS(GL!K5:K785,GL!H5:H785,"&gt;=4000",GL!B5:B785,"&gt;="&amp;DATE(2026,11,1),GL!B5:B785,"&lt;="&amp;DATE(2026,11,30))-SUMIFS(GL!J5:J785,GL!H5:H785,"&gt;=4000",GL!B5:B785,"&gt;="&amp;DATE(2026,11,1),GL!B5:B785,"&lt;="&amp;DATE(2026,11,30))</code></p>
+<p>Result: -65,521.88. Budget (revenue less direct costs less operating expenses):</p>
+<p><code>=BvA!L9-BvA!L13-BvA!L24</code></p>
+<p>Result: -69,694.65.</p>
+<h2>Findings</h2>
+<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Net result September, October, November, USD</td>
+<td>-42,401.70; -56,450.97; -65,521.88</td>
+</tr>
+<tr>
+<td>Net burn, November and three-month average, USD</td>
+<td>60,807.80; 40,045.83</td>
+</tr>
+<tr>
+<td>Revenue, actual and budget, USD</td>
+<td>70,453.15; 72,622.00</td>
+</tr>
+<tr>
+<td>Revenue difference: volume, mix, price, USD</td>
+<td>697.17; -2,309.17; -556.85</td>
+</tr>
+<tr>
+<td>Gross margin, actual and budget</td>
+<td>65.5%; 64.5%</td>
+</tr>
+<tr>
+<td>Revenue received in advance at 30 November, USD</td>
+<td>178,602.20</td>
+</tr>
+<tr>
+<td>Flagged budget differences, September to November</td>
+<td>14 of 60 monthly lines</td>
+</tr>
+<tr>
+<td>Cash at 30 November 2027, base and downside, USD</td>
+<td>192,599; 41,712</td>
+</tr>
+<tr>
+<td>Runway on recent actual burn</td>
+<td>20.7 months</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Synthetic data.</em></p>
+<h2>Check results</h2>
+<ul>
+<li>The second-method Python script passes all 16 of its checks. Its separate rebuild of the forecast matches workbook cash and net result to within USD 0.50 in both cases.</li>
+<li>The workbook’s 14 own tests pass, and 8 unit tests pass.</li>
+<li>The workbook holds 8,153 formulas. Recalculating it in LibreOffice on 17 December 2026 gave the same value in all 18,990 compared cells. An Excel recalculation on Windows on 8 December 2026 also matched all 18,990 cells (record: HANDOVER/evidence_2026-12-08).</li>
+</ul>
+<h2>Sources</h2>
+<p>The figures come from the invented data above. Definitions of annual recurring revenue and customer retention were sanity-checked against the <a href="https://s29.q4cdn.com/853855404/files/doc_financials/2026/q4/Q4-FY26-Shareholder-Letter_6-1.pdf">Samsara shareholder letter of 5 March 2026</a>, accessed 5 December 2026. No figures were taken from it. It is also an example of a subscription company reporting this family of measures.</p>
+<h2>Reproduce from the code</h2>
+<p>The scripts are not part of this download. These Windows PowerShell commands run them from the project’s code folder:</p>
+<pre><code class="language-powershell">py -3 -m pip install pandas openpyxl matplotlib reportlab
+py -3 generate_data.py
+py -3 build_workbook.py
+# open the built workbook in Excel, press Ctrl+Alt+F9, save, then:
+py -3 check_fpa.py
+py -3 build_board_pack.py
+py -3 -m unittest discover -s tests
+</code></pre>
+<h2>Limitations</h2>
+<ul>
+<li>The company and its records are invented. The causes of the budget differences are planned assumptions.</li>
+<li>No tax, interest or foreign exchange is modelled. There is one currency and one bank account.</li>
+<li>Annual plans are recognised in equal monthly parts from the invoice month; part months are ignored.</li>
+<li>Forecast drivers are simple and the downside includes no cost cuts. Runway beyond the forecast is an extension, not a forecast.</li>
+<li>November hosting cost is an estimate from usage records and the real bill may differ.</li>
+<li>Annual recurring revenue here is 12 times monthly recognised revenue.</li>
+<li>The data layouts have not been checked against a real accounting software export.</li>
+<li>These are findings only, not investment, tax or audit advice.</li>
+</ul><p><a href="index.html">Back to the project</a></p></article></div></main>
+<footer class="site" id="contact"><div class="wrap">
+<p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
+<p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
+<p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
+<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
