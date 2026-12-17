@@ -92,6 +92,24 @@
 - <strong>You get:</strong> a refreshable workbook with live formulas; a Checks sheet with PASS/FAIL tests; documented Power Query steps; a short how-to.
 - <strong>Turnaround:</strong> 3 to 5 working days.
 - <strong>Example:</strong> Synthetic workbooks with 12,026 and 8,153 live formulas and no typed numbers in the calculation sheets.</p></div></section>
+<section aria-labelledby="h-samples"><h2 id="h-samples">Samples</h2><article aria-labelledby="sample-power-query-month-end"><h3 id="sample-power-query-month-end">Power Query sample: import and match a month of statements</h3><div class="prose"><p><strong>Synthetic</strong></p>
+<p>Nine Power Query steps in Excel clean messy bank and M-Pesa exports, combine the monthly files and match the bank statement to the ledger by reference. The workbook then checks its own row counts and totals.</p>
+<ul>
+<li>263 bank lines and 480 M-Pesa lines cleaned.</li>
+<li>At 30 November 2026, 263 bank references compared: 256 matched, 3 in the ledger only, 3 on the statement only and 1 with a different amount.</li>
+</ul>
+<p><strong>What was run.</strong> Run in Excel for Windows on 16 December 2026: all 12 checks passed. It needs the privacy setting “Ignore the Privacy Levels”, and the four output tables were loaded by hand. Other Excel versions and regional settings were not tested.</p>
+<p><strong>Limits.</strong> The exports are invented, dates use English month names, and matching is by reference only.</p>
+<p><em>Synthetic data: invented statements and ledger.</em></p></div></article><article aria-labelledby="sample-retailer-dscr-stress"><h3 id="sample-retailer-dscr-stress">Loan stress sample: debt service cover and arrears</h3><div class="prose"><p><strong>Synthetic</strong></p>
+<p>For a KSh 3 million, 36-month loan at 16% to an invented retailer, the workbook asks how far sales can fall before the cash flow no longer covers the repayments comfortably.</p>
+<ul>
+<li>Debt service cover ratio (DSCR: cash earnings divided by loan repayments) is 1.80x in the base case. A 6.6% fall in sales takes it to 1.25x, and a 9.6% fall to 1.00x.</li>
+<li>On a separate 150-loan book, 28.8% of the balance is more than 30 days late (PAR30) and 19.7% is non-performing (NPL).</li>
+</ul>
+<p>Files: <a href="assets/samples/retailer-dscr-stress/retailer-dscr-credit-stress-model.xlsx">workbook</a>, <a href="assets/samples/retailer-dscr-stress/retailer-dscr-under-sales-and-rate-stress.png">stress chart</a>, <a href="assets/samples/retailer-dscr-stress/loan-book-arrears-ladder.png">arrears chart</a>.</p>
+<p><strong>What was run.</strong> The workbook was recalculated in Excel on Windows on 16 December 2026 and all its checks passed, with the same value in all 2,417 compared cells. The Python check scripts were not run on Windows.</p>
+<p><strong>Limits.</strong> The loan terms, default probabilities, loss rates and shocks are illustrative. Three months of results are multiplied up to a year. Arrears classes are a simplified version of the Central Bank of Kenya’s 2013 guideline. This is not a credit rating or a lending decision.</p>
+<p><em>Synthetic data: an invented retailer and loan book.</em></p><figure><img src="assets/samples/retailer-dscr-stress/loan-book-arrears-ladder.png" alt="Column chart of loan balances by arrears class for a 150-loan book, largest in Normal at KSh 9.27 million. PAR30 is 28.8% and the non-performing loan ratio 19.7%." width="1152" height="576" loading="lazy"><figcaption>Arrears ladder. Synthetic data.</figcaption></figure><figure><img src="assets/samples/retailer-dscr-stress/retailer-dscr-under-sales-and-rate-stress.png" alt="Line chart of debt service cover against falling sales at three interest rates. Cover is 1.80x in the base case, 1.25x after a 6.6% sales fall and 1.00x after a 9.6% fall." width="1152" height="608" loading="lazy"><figcaption>Debt service cover under stress. Synthetic data.</figcaption></figure><p><a href="assets/samples/retailer-dscr-stress/retailer-dscr-credit-stress-model.xlsx" download>Download the Excel workbook (retailer-dscr-credit-stress-model.xlsx)</a></p></div></article></section>
 <section aria-labelledby="h-roles"><h2 id="h-roles">The work behind each role</h2>
 <div class="prose"><p>Each role page lists the projects that show it.</p></div><ul class="rolelinks"><li><a class="btn ghost" href="roles/reconciliation-and-close.html">Reconciliation and close</a></li><li><a class="btn ghost" href="roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a></li><li><a class="btn ghost" href="roles/financial-data-and-economics.html">Financial data and economics</a></li></ul></section>
 <section aria-labelledby="h-contact"><h2 id="h-contact">Contact</h2>
