@@ -18,20 +18,21 @@
 <meta property="og:image" content="https://muhinja2002-svg.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rawlings Muhinja: Financial and data analyst: reconciliation, credit risk, Excel, SQL and Python">
+<meta property="og:image:alt" content="Rawlings Muhinja: Financial reconciliation analyst: credit risk, Excel, SQL and Python">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Reconcile eTIMS purchase invoices | Rawlings Muhinja">
 <meta name="twitter:description" content="A repeatable method for comparing your purchase ledger with the eTIMS and TIMS purchase invoices KRA lists for your PIN, using KRA&#x27;s own published rules.">
 <meta name="twitter:image" content="https://muhinja2002-svg.github.io/og-image.png">
-<meta name="twitter:image:alt" content="Rawlings Muhinja: Financial and data analyst: reconciliation, credit risk, Excel, SQL and Python">
+<meta name="twitter:image:alt" content="Rawlings Muhinja: Financial reconciliation analyst: credit risk, Excel, SQL and Python">
 <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://muhinja2002-svg.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://muhinja2002-svg.github.io/projects.html"}, {"@type": "ListItem", "position": 3, "name": "Reconciling eTIMS purchase invoices to your purchase ledger", "item": "https://muhinja2002-svg.github.io/guides/reconcile-etims-invoices.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="../index.html">Rawlings Muhinja</a>
+<a class="brand" href="../">Rawlings Muhinja</a>
 <nav class="main" aria-label="Main"><ul>
 <li><a href="../projects.html">Work</a></li>
 <li><a href="../skills.html">Skills</a></li>
@@ -41,8 +42,8 @@
 <li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
 </ul></nav></div></header>
 <main id="main">
-<div class="wrap"><p class="crumb"><a href="../guides.html">Guides</a> / Reconciling eTIMS purchase invoices to your purchase ledger</p>
-<article class="article" style="max-width:48rem"><h1>Reconciling eTIMS purchase invoices to your purchase ledger</h1>
+<div class="wrap"><p class="crumb"><a href="../">Home</a> / <a href="../projects.html">Work</a> / Reconciling eTIMS purchase invoices to your purchase ledger</p>
+<article class="article readcol"><h1>Reconciling eTIMS purchase invoices to your purchase ledger</h1>
 <p class="guide-meta">Last reviewed 14 December 2026. Written by Rawlings Muhinja.</p>
 <p class="note">This guide describes a way to compare records. It is not tax advice, it does not say what you may claim, and it is not a compliance result. Rules change: check the sources below, and ask KRA or a registered tax agent about your own case.</p>
 <h2>What this guide covers</h2>
@@ -73,7 +74,7 @@
 </ol>
 <h2>A worked example (Synthetic)</h2>
 <p>The invoices below are made up for this guide. The code does pass 1 and the labelling in step 4.</p>
-<pre><code class="language-python">import pandas as pd
+<pre tabindex="0"><code class="language-python">import pandas as pd
 
 # Synthetic example: made up for this guide, not real invoices.
 ledger = pd.DataFrame({
@@ -116,7 +117,7 @@ print(m[[&quot;pin&quot;, &quot;inv&quot;, &quot;status&quot;]].to_string(index=
 print(m[&quot;status&quot;].value_counts().to_string())
 </code></pre>
 <p>Output:</p>
-<pre><code class="language-text">  pin     inv                     status
+<pre tabindex="0"><code class="language-text">  pin     inv                     status
 SUP-A INV-001                    matched
 SUP-A INV-002 in ledger, not in KRA list
 SUP-B    0007                    matched
@@ -138,13 +139,13 @@ in KRA list, not in ledger    1
 <li>Passes 2 and 3 can match the wrong invoices when a supplier issues several invoices for the same amount.</li>
 </ul>
 <h2>Sources</h2><ul><li><a href="https://www.kra.go.ke/helping-tax-payers/faqs/the-vat-auto-populated-return">KRA FAQs: The VAT Auto-Populated Return</a>. Opened on 14 December 2026.</li><li><a href="https://www.kra.go.ke/images/publications/FAQS-FOR-THE-VAT-AUTOPOPULATED-RETURN-090724.pdf">KRA: Frequently Asked Questions on the Autopopulated VAT Return (PDF, file name ends 090724)</a>. Opened on 14 December 2026.</li></ul>
-<p><a href="../guides.html">All guides</a> · <a href="../hire.html">Hire me</a></p></article></div></main>
+<p><a href="../guides.html">All guides</a> · <a href="../hire.html">Hire me</a></p></article></div><details class="scope-box"><summary>Scope: what is and is not included</summary><table class="scope"><caption class="sr">What is and is not included, and what needs a registered professional</caption><thead><tr><th scope="col">In scope</th><th scope="col">Not in scope</th><th scope="col">Needs a registered professional</th></tr></thead><tbody><tr><td data-label="In scope">Compare two records for one period line by line, and classify and explain every difference.</td><td data-label="Not in scope">Not an audit opinion</td><td data-label="Needs a registered professional">Audit opinions: a CPA licensed to audit</td></tr><tr><td data-label="In scope">Turn messy exports or PDF reports into a clean, documented table.</td><td data-label="Not in scope">Not tax advice</td><td data-label="Needs a registered professional">Returns and KRA matters: your registered tax agent or CPA</td></tr><tr><td data-label="In scope">Analysis and bookkeeping support.</td><td data-label="Not in scope">Not legal advice</td><td data-label="Needs a registered professional">Legal advice: a lawyer</td></tr><tr><td data-label="In scope">State results as facts: matched, did not match or could not be verified.</td><td data-label="Not in scope">Not a compliance result</td><td data-label="Needs a registered professional">Compliance sign-off: a suitably qualified professional</td></tr></tbody></table></details></main>
 <footer class="site" id="contact"><div class="wrap">
 <p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
 <p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
 <p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
-<nav aria-label="Roles and guides"><p><a href="../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../guides.html">Guides</a></p></nav>
-<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+<nav aria-label="Roles and guides"><p><a href="../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../guides.html">Guides</a> · <a href="../method.html">Method and corrections</a> · <a href="../privacy.html">Privacy</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="mailto:muhinja2002@gmail.com?subject=CV%20request">CV on request</a></p>
 </div></footer>
 <script src="../assets/site.js" defer></script>
 </body>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How this was verified: month-end close Kenya eTIMS VAT re...</title>
+<title>How this was verified: month-end close, eTIMS and VAT</title>
 <meta name="description" content="Sources, method, recomputation steps and limits behind November month-end close for a hardware retailer.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://muhinja2002-svg.github.io/projects/kenyan-sme-month-end-close-etims-vat/verify.html">
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
 <meta property="og:site_name" content="Rawlings Muhinja">
 <meta property="og:type" content="article">
-<meta property="og:title" content="How this was verified: month-end close Kenya eTIMS VAT re...">
+<meta property="og:title" content="How this was verified: month-end close, eTIMS and VAT">
 <meta property="og:description" content="Sources, method, recomputation steps and limits behind November month-end close for a hardware retailer.">
 <meta property="og:url" content="https://muhinja2002-svg.github.io/projects/kenyan-sme-month-end-close-etims-vat/verify.html">
 <meta property="og:image" content="https://muhinja2002-svg.github.io/og-kenyan-sme-month-end-close-etims-vat.png">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="November month-end close for a hardware retailer">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How this was verified: month-end close Kenya eTIMS VAT re...">
+<meta name="twitter:title" content="How this was verified: month-end close, eTIMS and VAT">
 <meta name="twitter:description" content="Sources, method, recomputation steps and limits behind November month-end close for a hardware retailer.">
 <meta name="twitter:image" content="https://muhinja2002-svg.github.io/og-kenyan-sme-month-end-close-etims-vat.png">
 <meta name="twitter:image:alt" content="November month-end close for a hardware retailer">
@@ -31,7 +31,7 @@
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="../../index.html">Rawlings Muhinja</a>
+<a class="brand" href="../../">Rawlings Muhinja</a>
 <nav class="main" aria-label="Main"><ul>
 <li><a href="../../projects.html" aria-current="page">Work</a></li>
 <li><a href="../../skills.html">Skills</a></li>
@@ -41,45 +41,45 @@
 <li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
 </ul></nav></div></header>
 <main id="main">
-<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="index.html">November month-end close for a hardware retailer</a></p>
-<article class="article" style="max-width:52rem"><p class="kicker">November month-end close for a hardware retailer</p><h1>How this was verified</h1>
+<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="./">November month-end close for a hardware retailer</a></p>
+<article class="article readcol"><p class="kicker">November month-end close for a hardware retailer</p><h1>How this was verified: hardware retailer month-end close</h1><section class="glance-box" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl class="glance"><div><dt>What this checks</dt><dd>Can a small Kenyan hardware retailer close November 2026 with its bank, M-Pesa, eTIMS (electronic tax invoice), value added tax (VAT) and payroll records all agreeing?</dd></div><div><dt>Data</dt><dd>Synthetic data: an invented business.</dd></div><div><dt>Tool</dt><dd>Excel, LibreOffice, matplotlib</dd></div><div><dt>Last updated</dt><dd>22 December 2026</dd></div><div><dt>What it does not claim</dt><dd>All business records are invented, and the causes behind the exceptions were planted.</dd></div></dl></section>
 <p><strong>Synthetic</strong></p>
 <h2>The question</h2>
 <p>Can a small Kenyan hardware retailer close November 2026 with its bank, M-Pesa, eTIMS (electronic tax invoice), value added tax (VAT) and payroll records all agreeing?</p>
 <h2>Answer</h2>
 <p>Yes. Across September to November, 20 exceptions were logged: 10 resolved, 8 explained, 2 open and 0 unexplained. The bank reconciliation difference is KSh 0.00 at each month end, and November net VAT payable is KSh 101,424.45.</p>
 <h2>Data</h2>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 1, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Record</th>
-<th>Size</th>
+<th class="num">Size</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Ledger journal lines</td>
-<td>1,840</td>
+<td class="num">1,840</td>
 </tr>
 <tr>
 <td>Bank statement lines</td>
-<td>263</td>
+<td class="num">263</td>
 </tr>
 <tr>
 <td>M-Pesa till statement lines</td>
-<td>480</td>
+<td class="num">480</td>
 </tr>
 <tr>
 <td>eTIMS sales documents</td>
-<td>992</td>
+<td class="num">992</td>
 </tr>
 <tr>
 <td>eTIMS purchase documents</td>
-<td>96</td>
+<td class="num">96</td>
 </tr>
 <tr>
 <td>Staff on payroll, by code</td>
-<td>8</td>
+<td class="num">8</td>
 </tr>
 </tbody>
 </table></div>
@@ -104,45 +104,45 @@
 <p><strong>Exceptions logged.</strong> <code>=COUNTA(Exceptions!A5:A24)</code> gives 20.</p>
 <p><strong>Exceptions still open.</strong> <code>=COUNTIF(Exceptions!J5:J24,"Open")</code> gives 2.</p>
 <h2>Findings</h2>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 2, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Item</th>
-<th>September</th>
-<th>October</th>
-<th>November</th>
+<th class="num">September</th>
+<th class="num">October</th>
+<th class="num">November</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Net sales, KSh</td>
-<td>2,999,462.87</td>
-<td>3,143,294.02</td>
-<td>3,233,944.82</td>
+<td class="num">2,999,462.87</td>
+<td class="num">3,143,294.02</td>
+<td class="num">3,233,944.82</td>
 </tr>
 <tr>
 <td>Net profit, KSh</td>
-<td>173,567.74</td>
-<td>180,851.26</td>
-<td>154,498.57</td>
+<td class="num">173,567.74</td>
+<td class="num">180,851.26</td>
+<td class="num">154,498.57</td>
 </tr>
 <tr>
 <td>Output VAT, KSh</td>
-<td>479,914.13</td>
-<td>502,926.98</td>
-<td>517,431.18</td>
+<td class="num">479,914.13</td>
+<td class="num">502,926.98</td>
+<td class="num">517,431.18</td>
 </tr>
 <tr>
 <td>Input VAT claimed, KSh</td>
-<td>365,628.22</td>
-<td>414,098.92</td>
-<td>416,006.73</td>
+<td class="num">365,628.22</td>
+<td class="num">414,098.92</td>
+<td class="num">416,006.73</td>
 </tr>
 <tr>
 <td>Net VAT payable, KSh</td>
-<td>114,285.91</td>
-<td>88,828.06</td>
-<td>101,424.45</td>
+<td class="num">114,285.91</td>
+<td class="num">88,828.06</td>
+<td class="num">101,424.45</td>
 </tr>
 </tbody>
 </table></div>
@@ -156,7 +156,7 @@
 <li>The download is that file with some notes on unsettled tax questions removed. No formula or computed value was changed.</li>
 </ul>
 <h2>Rates used</h2>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 3, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Item</th>
@@ -218,24 +218,101 @@
 </table></div>
 <p><em>These are public rates. The business they are applied to is invented. KRA is the Kenya Revenue Authority.</em></p>
 <h2>Sources</h2>
-<ul>
-<li><a href="https://www.kra.go.ke/images/publications/VAT_8112023.pdf">KRA VAT brochure</a>, accessed 5 December 2026.</li>
-<li><a href="https://www.kra.go.ke/helping-tax-payers/faqs/the-vat-auto-populated-return">KRA questions on the auto-populated VAT return</a>, accessed 5 December 2026.</li>
-<li><a href="https://www.kra.go.ke/helping-tax-payers/faqs/learn-about-etims">KRA questions on eTIMS</a>, accessed 5 December 2026.</li>
-<li><a href="https://www.kra.go.ke/images/publications/PAYE-Brochure-2026.pdf">KRA PAYE brochure 2026/27</a>, accessed 5 December 2026.</li>
-<li><a href="https://www.kra.go.ke/component/knowledge_base/category/3">KRA filing and payment deadlines</a>, accessed 8 December 2026.</li>
-<li><a href="https://www.kra.go.ke/images/publications/Finance-Act-2026.pdf">Finance Act 2026</a>, accessed 8 December 2026.</li>
-<li><a href="https://www.refworld.org/sites/default/files/2026-09/kenya_the_social_health_insurance_regulations.pdf">Social Health Insurance Regulations, hosted copy</a>, accessed 8 December 2026.</li>
-<li><a href="https://www.nssf.or.ke/new-nssf-rates-employer-obligations">NSSF employer obligations</a>, accessed 8 December 2026.</li>
-<li><a href="https://gaa.go.ke/sites/default/files/2026-02/Notice%20To%20Employers%20%E2%80%94%20Year%204%20%282026%29%20NSSF%20Contribution%20Rates%20.pdf">NSSF notice to employers, hosted copy</a>, accessed 5 December 2026.</li>
-<li><a href="https://www.kra.go.ke/images/publications/L-N-128--The-VAT-Amendment-of-Rate-of-Tax-Or_260714_193047.pdf">Legal Notice 128 of 2026</a>, accessed 9 December 2026.</li>
-<li><a href="https://www.kra.go.ke/popular-links/finance-act-2026-what-it-means-for-you">KRA on the Finance Act 2026</a>, accessed 9 December 2026.</li>
-</ul>
+<div class="tablewrap" role="region" aria-label="Table 4, scrolls sideways on small screens" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Publisher</th>
+<th>Link to the primary document</th>
+<th>Retrieved</th>
+<th>Reuse terms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KRA VAT brochure</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/images/publications/VAT_8112023.pdf">kra.go.ke</a></td>
+<td>5 December 2026</td>
+<td>Public government publication; cited, not republished.</td>
+</tr>
+<tr>
+<td>KRA questions on the auto-populated VAT return</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/helping-tax-payers/faqs/the-vat-auto-populated-return">kra.go.ke</a></td>
+<td>5 December 2026</td>
+<td>Public government page; cited, not republished.</td>
+</tr>
+<tr>
+<td>KRA questions on eTIMS</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/helping-tax-payers/faqs/learn-about-etims">kra.go.ke</a></td>
+<td>5 December 2026</td>
+<td>Public government page; cited, not republished.</td>
+</tr>
+<tr>
+<td>KRA PAYE brochure 2026/27</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/images/publications/PAYE-Brochure-2026.pdf">kra.go.ke</a></td>
+<td>5 December 2026</td>
+<td>Public government publication; cited, not republished.</td>
+</tr>
+<tr>
+<td>KRA filing and payment deadlines</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/component/knowledge_base/category/3">kra.go.ke</a></td>
+<td>8 December 2026</td>
+<td>Public government page; cited, not republished.</td>
+</tr>
+<tr>
+<td>Finance Act 2026</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/images/publications/Finance-Act-2026.pdf">kra.go.ke</a></td>
+<td>8 December 2026</td>
+<td>Public statute text; cited, not republished.</td>
+</tr>
+<tr>
+<td>Social Health Insurance Regulations, hosted copy</td>
+<td>UNHCR Refworld (hosted copy)</td>
+<td><a href="https://www.refworld.org/sites/default/files/2026-09/kenya_the_social_health_insurance_regulations.pdf">refworld.org</a></td>
+<td>8 December 2026</td>
+<td>Public statute text; cited, not republished.</td>
+</tr>
+<tr>
+<td>NSSF employer obligations</td>
+<td>NSSF</td>
+<td><a href="https://www.nssf.or.ke/new-nssf-rates-employer-obligations">nssf.or.ke</a></td>
+<td>8 December 2026</td>
+<td>Public page of the fund; cited, not republished.</td>
+</tr>
+<tr>
+<td>NSSF notice to employers, hosted copy</td>
+<td>NSSF (hosted copy)</td>
+<td><a href="https://gaa.go.ke/sites/default/files/2026-02/Notice%20To%20Employers%20%E2%80%94%20Year%204%20%282026%29%20NSSF%20Contribution%20Rates%20.pdf">gaa.go.ke</a></td>
+<td>5 December 2026</td>
+<td>Public notice and public tax alert; cited, not republished.</td>
+</tr>
+<tr>
+<td>Legal Notice 128 of 2026</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/images/publications/L-N-128--The-VAT-Amendment-of-Rate-of-Tax-Or_260714_193047.pdf">kra.go.ke</a></td>
+<td>9 December 2026</td>
+<td>Public Gazette notice; cited, not republished.</td>
+</tr>
+<tr>
+<td>KRA on the Finance Act 2026</td>
+<td>Kenya Revenue Authority</td>
+<td><a href="https://www.kra.go.ke/popular-links/finance-act-2026-what-it-means-for-you">kra.go.ke</a></td>
+<td>9 December 2026</td>
+<td>Public government page; cited, not republished.</td>
+</tr>
+</tbody>
+</table></div>
 <h2>Comparable work in practice</h2>
 <p>The tax authority itself pre-fills VAT returns from eTIMS data and applies buyer and timing rules (see the auto-populated return page above). A <a href="https://allafrica.com/stories/202611180182.html">news report of 18 November 2026</a> records it acknowledging that some taxpayers had seen inconsistencies in invoice reconciliation.</p>
 <h2>Reproduce from the code</h2>
 <p>The scripts are not part of this download. These Windows PowerShell commands run them from the project’s code folder:</p>
-<pre><code class="language-powershell">py -3 -m pip install pandas openpyxl matplotlib
+<pre tabindex="0"><code class="language-powershell">py -3 -m pip install pandas openpyxl matplotlib
 py -3 generate_data.py
 py -3 build_workbook.py
 # open the built workbook in Excel, press Ctrl+Alt+F9, save, then:
@@ -254,13 +331,13 @@ py -3 -m unittest discover -s tests
 <li>The M-Pesa fee lines carry no VAT, a simplification. The M-Pesa fee rate and depreciation rate are illustrative.</li>
 <li>The workbook was not tested in spreadsheet programs other than Excel and LibreOffice.</li>
 <li>These are findings only, not tax advice, an audit or a compliance opinion.</li>
-</ul><p><a href="index.html">Back to the project</a></p></article></div></main>
+</ul><p><a href="./">Back to the project</a></p></article></div><div class="wrap"><p class="small report-error">Found an error? Email muhinja2002@gmail.com with the page and the figure; I will check it against the source and log any change on the <a href="../../method.html">Method and corrections</a> page.</p></div><details class="scope-box"><summary>Scope: what is and is not included</summary><table class="scope"><caption class="sr">What is and is not included, and what needs a registered professional</caption><thead><tr><th scope="col">In scope</th><th scope="col">Not in scope</th><th scope="col">Needs a registered professional</th></tr></thead><tbody><tr><td data-label="In scope">Compare two records for one period line by line, and classify and explain every difference.</td><td data-label="Not in scope">Not an audit opinion</td><td data-label="Needs a registered professional">Audit opinions: a CPA licensed to audit</td></tr><tr><td data-label="In scope">Turn messy exports or PDF reports into a clean, documented table.</td><td data-label="Not in scope">Not tax advice</td><td data-label="Needs a registered professional">Returns and KRA matters: your registered tax agent or CPA</td></tr><tr><td data-label="In scope">Analysis and bookkeeping support.</td><td data-label="Not in scope">Not legal advice</td><td data-label="Needs a registered professional">Legal advice: a lawyer</td></tr><tr><td data-label="In scope">State results as facts: matched, did not match or could not be verified.</td><td data-label="Not in scope">Not a compliance result</td><td data-label="Needs a registered professional">Compliance sign-off: a suitably qualified professional</td></tr></tbody></table></details></main>
 <footer class="site" id="contact"><div class="wrap">
 <p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
 <p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
 <p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
-<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a></p></nav>
-<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a> · <a href="../../method.html">Method and corrections</a> · <a href="../../privacy.html">Privacy</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="mailto:muhinja2002@gmail.com?subject=CV%20request">CV on request</a></p>
 </div></footer>
 <script src="../../assets/site.js" defer></script>
 </body>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How this was verified: Kenya interest rate pass-through</title>
-<meta name="description" content="Sources, method, recomputation steps and limits behind How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026.">
+<meta name="description" content="Sources, method, recomputation steps and limits behind the Kenya lending-rate and Central Bank Rate project, estimated January 2023 to September 2026.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://muhinja2002-svg.github.io/projects/kenya-policy-rate-transmission-monitor/verify.html">
 <link rel="icon" href="../../favicon.ico" sizes="any">
@@ -13,25 +13,25 @@
 <meta property="og:site_name" content="Rawlings Muhinja">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How this was verified: Kenya interest rate pass-through">
-<meta property="og:description" content="Sources, method, recomputation steps and limits behind How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026.">
+<meta property="og:description" content="Sources, method, recomputation steps and limits behind the Kenya lending-rate and Central Bank Rate project, estimated January 2023 to September 2026.">
 <meta property="og:url" content="https://muhinja2002-svg.github.io/projects/kenya-policy-rate-transmission-monitor/verify.html">
 <meta property="og:image" content="https://muhinja2002-svg.github.io/og-kenya-policy-rate-transmission-monitor.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026">
+<meta property="og:image:alt" content="Kenyan bank lending rates and the Central Bank Rate: charts 2022 to 2026, estimate January 2023 to September 2026">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How this was verified: Kenya interest rate pass-through">
-<meta name="twitter:description" content="Sources, method, recomputation steps and limits behind How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026.">
+<meta name="twitter:description" content="Sources, method, recomputation steps and limits behind the Kenya lending-rate and Central Bank Rate project, estimated January 2023 to September 2026.">
 <meta name="twitter:image" content="https://muhinja2002-svg.github.io/og-kenya-policy-rate-transmission-monitor.png">
-<meta name="twitter:image:alt" content="How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026">
+<meta name="twitter:image:alt" content="Kenyan bank lending rates and the Central Bank Rate: charts 2022 to 2026, estimate January 2023 to September 2026">
 <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="../../index.html">Rawlings Muhinja</a>
+<a class="brand" href="../../">Rawlings Muhinja</a>
 <nav class="main" aria-label="Main"><ul>
 <li><a href="../../projects.html" aria-current="page">Work</a></li>
 <li><a href="../../skills.html">Skills</a></li>
@@ -41,13 +41,13 @@
 <li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
 </ul></nav></div></header>
 <main id="main">
-<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="index.html">How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026</a></p>
-<article class="article" style="max-width:52rem"><p class="kicker">How Kenyan bank lending rates moved with the Central Bank Rate, 2022 to 2026</p><h1>How this was verified</h1>
+<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="./">Kenyan bank lending rates and the Central Bank Rate: charts 2022 to 2026, estimate January 2023 to September 2026</a></p>
+<article class="article readcol"><p class="kicker">Kenyan bank lending rates and the Central Bank Rate: charts 2022 to 2026, estimate January 2023 to September 2026</p><h1>How this was verified: Kenya interest rate pass-through</h1><section class="glance-box" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl class="glance"><div><dt>What this checks</dt><dd>How closely, and with what delay, did bank lending rates, credit growth and inflation move with the Central Bank of Kenya&#x27;s rate decisions between 2023 and 2026, so that the Monetary Policy Committee, bank treasuries and public-finance analysts can judge how well the policy rate and borrowing costs line up?</dd></div><div><dt>Data</dt><dd>All inputs are published CBK or KNBS series or notices.</dd></div><div><dt>Tool</dt><dd>Python, pandas, statsmodels, openpyxl, Excel</dd></div><div><dt>Last updated</dt><dd>22 December 2026</dd></div><div><dt>What it does not claim</dt><dd>Small sample. 45 months and 14 rate-changing decisions (4 increases, 10 cuts) in one hiking and one cutting cycle; the lags also draw on two 2022 increases.</dd></div></dl></section>
 <p>Rawlings Muhinja | Independent Financial Analysis | Data extracted 8 December 2026 | Page rebuilt 14 December 2026 | Association only</p>
-<p>This page says where every figure comes from, how it was checked, what was not checked and what was never run. The project summary is on the main page. Every figure here is produced by code published in the project's repository. The proof-strip figures were re-derived from the raw files on 14 December 2026 and matched the earlier results line for line; the charts, brief and workbook were rebuilt the same day with no value changed and the unit tests were re-run (see Check results); every other check below was run on 11 December 2026.</p>
+<p>This page says where every figure comes from, how it was checked, what was not checked and what was never run. The project summary is on the main page. Every figure here is produced by code published in the project's repository. The three headline figures were re-derived from the raw files on 14 December 2026 and matched the earlier results line for line; the charts, brief and workbook were rebuilt the same day with no value changed and the unit tests were re-run (see Check results); every other check below was run on 11 December 2026.</p>
 <p>Terms used on this page: pp = percentage points; bp = basis points (0.01 pp); CBR = Central Bank Rate; CBK = Central Bank of Kenya; KNBS = Kenya National Bureau of Statistics; MPC = Monetary Policy Committee; CI = 95% confidence interval; KES/USD = Kenyan shillings per US dollar; RBCP = Risk-Based Credit Pricing model.</p>
 <h2>Headline figures</h2>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 1, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Pass-through estimate</th>
@@ -75,58 +75,58 @@
 <p><strong>Hero number: 0.79 pp of lending-rate change per 1 pp of CBR change, mean lag 2.6 months (association).</strong></p>
 <h2>3. Sources and data provenance</h2>
 <p>All inputs are published CBK or KNBS series or notices. Extraction date for the CBK exports: 8 December 2026 (CBR decisions read from MPC releases 5 to 8 December 2026).</p>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 2, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
-<th>Publisher and table</th>
-<th>URL</th>
-<th>Extracted</th>
-<th>Licence note</th>
-<th>Rows</th>
+<th>Source</th>
+<th>Publisher</th>
+<th>Link to the primary document</th>
+<th>Retrieved</th>
+<th>Reuse terms</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>CBK, MPC press releases, reports and background decks</td>
-<td>https://centralbank.go.ke/communication-category/mpc-press-releases/ (one URL per row of the decision table)</td>
-<td>5-8 Dec 2026</td>
+<td>Central Bank of Kenya</td>
+<td><a href="https://centralbank.go.ke/communication-category/mpc-press-releases/">centralbank.go.ke</a></td>
+<td>5 to 8 December 2026</td>
 <td>Public; no terms-of-use page found; All Rights Reserved footer; terms check pending; no documents copied</td>
-<td>28 decision rows (Jan 2022 start level to Oct 2026)</td>
 </tr>
 <tr>
 <td>CBK, Commercial banks weighted average rates</td>
-<td>https://centralbank.go.ke/statistics/commercial-banks-weighted-average-rates/</td>
-<td>8 Dec 2026</td>
+<td>Central Bank of Kenya</td>
+<td><a href="https://centralbank.go.ke/statistics/commercial-banks-weighted-average-rates/">centralbank.go.ke</a></td>
+<td>8 December 2026</td>
 <td>As above; raw exports not republished</td>
-<td>58 months</td>
 </tr>
 <tr>
 <td>CBK, Inflation Rates (12-month, data from KNBS)</td>
-<td>https://www.centralbank.go.ke/inflation-rates/</td>
-<td>8 Dec 2026</td>
+<td>Central Bank of Kenya</td>
+<td><a href="https://www.centralbank.go.ke/inflation-rates/">centralbank.go.ke</a></td>
+<td>8 December 2026</td>
 <td>As above; KNBS footer also All Rights Reserved</td>
-<td>58 months</td>
 </tr>
 <tr>
 <td>CBK, Monetary and Finance Statistics, Depository Corporation Survey, "Private Sector*"</td>
-<td>https://www.centralbank.go.ke/statistics/monetary-finance-statistics/</td>
-<td>8 Dec 2026</td>
+<td>Central Bank of Kenya</td>
+<td><a href="https://www.centralbank.go.ke/statistics/monetary-finance-statistics/">centralbank.go.ke</a></td>
+<td>8 December 2026</td>
 <td>As above; levels not republished, only derived growth</td>
-<td>levels Jan 2021 to Sep 2026; 57 growth months</td>
 </tr>
 <tr>
 <td>CBK, Exchange Rate Statistics, period average, US dollar</td>
-<td>https://centralbank.go.ke/statistics/exchange-rate-statistics/</td>
-<td>8 Dec 2026</td>
+<td>Central Bank of Kenya</td>
+<td><a href="https://centralbank.go.ke/statistics/exchange-rate-statistics/">centralbank.go.ke</a></td>
+<td>8 December 2026</td>
 <td>As above</td>
-<td>58 months</td>
 </tr>
 <tr>
 <td>CBK, MPC press release, meeting of 9 December 2026 (postscript only)</td>
-<td>https://centralbank.go.ke/wp-content/uploads/comm_12749/MPC-Press-Release-Meeting-of-December-9-2026-1.pdf</td>
-<td>11 Dec 2026</td>
+<td>Central Bank of Kenya</td>
+<td><a href="https://centralbank.go.ke/wp-content/uploads/comm_12749/MPC-Press-Release-Meeting-of-December-9-2026-1.pdf">centralbank.go.ke</a></td>
+<td>11 December 2026</td>
 <td>Public CBK publication; cited, not copied</td>
-<td>not used in any estimate</td>
 </tr>
 </tbody>
 </table></div>
@@ -152,78 +152,78 @@
 <h2>5. Findings</h2>
 <p><strong>Policy path and lending rates (descriptive).</strong> The CBR rose 425 bp from 8.75% (Jan 2023) to 13.00% (Feb 2024) and fell 425 bp back to 8.75% (Feb 2026); it has been held at every meeting since (Apr, Jun, Aug, Oct 2026). The lending rate rose from 12.77% (Jan 2023) to a 17.22% peak in Nov 2024 (nine months after the CBR peak, three after the first cut) and was 14.37% in Oct 2026, 2.85 pp below the peak.</p>
 <p><strong>Main result.</strong> Cumulative pass-through 0.79 (95% CI 0.58 to 1.00), mean lag 2.6 months. Lag weights: 0: 0.01, 1: 0.20, 2: 0.27, 3: 0.14, 4: 0.02, 5: 0.09, 6: 0.06 (months after the decision).</p>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 3, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Variant</th>
-<th>Cumulative per 1 pp</th>
+<th class="num">Cumulative per 1 pp</th>
 <th>95% CI</th>
 <th>Mean lag (months)</th>
-<th>n</th>
+<th class="num">n</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Main (lags 0-6)</td>
-<td>0.79</td>
+<td class="num">0.79</td>
 <td>0.58 to 1.00</td>
 <td>2.6</td>
-<td>45</td>
+<td class="num">45</td>
 </tr>
 <tr>
 <td>Lags 0-3</td>
-<td>0.71</td>
+<td class="num">0.71</td>
 <td>0.53 to 0.88</td>
 <td>1.9</td>
-<td>45</td>
+<td class="num">45</td>
 </tr>
 <tr>
 <td>Lags 0-9</td>
-<td>0.80</td>
+<td class="num">0.80</td>
 <td>0.57 to 1.02</td>
 <td>2.8</td>
-<td>45</td>
+<td class="num">45</td>
 </tr>
 <tr>
 <td>+ KES/USD controls</td>
-<td>0.78</td>
+<td class="num">0.78</td>
 <td>0.56 to 1.00</td>
 <td>2.9</td>
-<td>45</td>
+<td class="num">45</td>
 </tr>
 <tr>
 <td>Sample to Feb 2026</td>
-<td>0.77</td>
+<td class="num">0.77</td>
 <td>0.55 to 0.99</td>
 <td>2.5</td>
-<td>38</td>
+<td class="num">38</td>
 </tr>
 <tr>
 <td>Increases only</td>
-<td>0.79</td>
+<td class="num">0.79</td>
 <td>0.54 to 1.05</td>
 <td>2.4</td>
-<td>45</td>
+<td class="num">45</td>
 </tr>
 <tr>
 <td>Cuts only</td>
-<td>0.76</td>
+<td class="num">0.76</td>
 <td>0.22 to 1.29</td>
 <td>4.0</td>
-<td>45</td>
+<td class="num">45</td>
 </tr>
 <tr>
 <td>Long run, error-correction (indicative)</td>
-<td>1.11</td>
+<td class="num">1.11</td>
 <td>0.46 to 1.77</td>
 <td>speed -0.059 per month</td>
-<td>45</td>
+<td class="num">45</td>
 </tr>
 </tbody>
 </table></div>
 <p>The result is stable across lag length, the exchange-rate control and the pre-2026 sample. Increases and cuts differ by 0.04 pp (p = 0.91); the interval for cuts is wide. The long-run estimate is above 1 but its interval includes 1 and the adjustment speed is slow, so it is indicative only.</p>
 <p><strong>Credit growth and inflation (weakest evidence).</strong> Distributed lag, six months: credit growth -2.17 (-3.74 to -0.60), mean lag 3.8 months; inflation -0.76 (-1.10 to -0.41), mean lag 3.6 months (per 1 pp CBR change, in pp of the outcome's monthly change). Local projections, per 1 pp:</p>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 4, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Outcome, months after</th>
@@ -305,7 +305,7 @@
 <p><strong>Diagnostics (main model).</strong> Durbin-Watson 1.48; Breusch-Godfrey p = 0.086; Breusch-Pagan p = 0.804; Jarque-Bera p = 0.021 (residuals not normal, so intervals are approximate); maximum VIF 1.38. Unit-root tests are borderline (lending rate level p = 0.086, first difference p = 0.073).</p>
 <h3>Check results</h3>
 <p>Linux, Python 3.12.3 with pandas 3.0.6, numpy 2.5.4, statsmodels 0.15.0, scipy 1.18.1 and openpyxl 3.1.5.</p>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 5, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Check</th>
@@ -316,7 +316,7 @@
 <tbody>
 <tr>
 <td>Unit and pipeline tests (<code>pytest -q</code>)</td>
-<td>23 collected, 23 passed (5.92s), re-run 14 Dec 2026 from a clean copy of the whole project</td>
+<td>23 collected, 23 passed (5.92s), re-run 14 December 2026 from a clean copy of the whole project</td>
 <td>the project's working folder (the test file needs the cleaned source files and raw exports, so it is not part of the published code)</td>
 </tr>
 <tr>
@@ -345,17 +345,17 @@
 <td><code>kenya-policy-rate-monitor.xlsx</code></td>
 </tr>
 <tr>
-<td>Workbook rebuilt with the source line (14 Dec 2026)</td>
+<td>Workbook rebuilt with the source line (14 December 2026)</td>
 <td>879 formulas, 0 errors after recalculation; every other cell, formula and stored value identical to the earlier workbook; Excel-versus-Python output identical</td>
 <td><code>kenya-policy-rate-monitor.xlsx</code>, <code>check_workbook_parity.py</code></td>
 </tr>
 <tr>
-<td>Charts and brief rebuilt (14 Dec 2026)</td>
+<td>Charts and brief rebuilt (14 December 2026)</td>
 <td>Value labels, axis-start notes and source footers added; no plotted value changed. The brief's text differs from the earlier version only in its last line. Every label added to the CBR path, CBR-versus-lending and real-rates charts re-derived from the raw files: all match</td>
 <td><code>make_charts.py</code>, <code>make_brief_pdf.py</code></td>
 </tr>
 <tr>
-<td>Latest figures against the CBK release of 9 Dec 2026</td>
+<td>Latest figures against the CBK release of 9 December 2026</td>
 <td>October 2026 lending rate 14.37 and inflation 7.32 agree, after rounding, with the release's 14.4 and 7.3</td>
 <td>postscript below</td>
 </tr>
@@ -384,7 +384,7 @@
 <ul>
 <li>The credit-growth and inflation distributed-lag and local-projection estimates were computed with statsmodels and not separately recomputed.</li>
 <li>The CBR decision table is a transcription of CBK documents. The month and rate of every decision come from CBK; the day of the month for four 2025 meetings (Apr, Jun, Aug, Oct) comes from a secondary news site. Month-end series do not depend on those days.</li>
-<li>Annual Report 2025/26 Tables 5.1 and 5.2 were read in a nine-page extract; they were not re-read in the full PDF on 11 Dec 2026. The report's address and the 9 December 2026 press release were confirmed on 11 Dec 2026 (the release was opened and read). The other cited pages were read during the 8 to 9 Dec build and were not re-opened on 11 Dec.</li>
+<li>Annual Report 2025/26 Tables 5.1 and 5.2 were read in a nine-page extract; they were not re-read in the full PDF on 11 December 2026. The report's address and the 9 December 2026 press release were confirmed on 11 December 2026 (the release was opened and read). The other cited pages were read during the 8 to 9 Dec build and were not re-opened on 11 Dec.</li>
 <li>Data terms: no CBK or KNBS terms-of-use page exists and both sites say All Rights Reserved; a terms check is pending. Raw exports and the source workbooks are not republished; the published Excel workbook carries the monthly series as published in its Inputs sheet, and the repository's monthly panel carries the same columns.</li>
 <li>Association only: no check here tests for cause.</li>
 </ul>
@@ -419,19 +419,19 @@
 <p>The code is published in the project's repository, together with the monthly panel (58 rows) and the CBR decision table (28 rows) as small derived files with source citations. Raw exports stay private. The steps below ran on Linux with Python 3.12; the Windows PowerShell form of the same steps was written and read but has not been run on Windows. They are described rather than pasted because the exact commands depend on where the files sit in the repository.</p>
 <ol>
 <li>Install Python 3.11 or later. In a clean folder holding the repository's code and the two small input files, create a virtual environment and install the packages listed in <code>requirements.txt</code>.</li>
-<li>Run <code>run_analysis.py</code>. It reads the monthly panel and the CBR decision table, both described in section 3, and writes the results file (<code>results_summary.json</code>), the diagnostics and the derived tables. The 0.79 estimate and the range of 0.71 to 0.80 (proof-strip figures 1 and 2) come from this results file.</li>
+<li>Run <code>run_analysis.py</code>. It reads the monthly panel and the CBR decision table, both described in section 3, and writes the results file (<code>results_summary.json</code>), the diagnostics and the derived tables. The 0.79 estimate and the range of 0.71 to 0.80 come from this results file.</li>
 <li>Run <code>qa_regression_check.py</code>. Expect <code>RESULT: PASS</code>, with cumulative 0.785790, interval 0.575614 to 0.995966, mean lag 2.614145 and n = 45. This recomputes figure 1 from the panel with hand-written least squares and Newey-West errors.</li>
 <li>Run <code>descriptive_checks.py</code>, <code>make_charts.py</code>, <code>build_workbook.py</code> and <code>make_brief_pdf.py</code> to rebuild the descriptive tables, the charts, the workbook and the brief.</li>
 <li>For the second-method recomputation of figures 1 to 3 from raw files, run <code>qa_from_raw.py</code> (expect 45 of 45 comparisons and <code>RESULT: PASS</code>) and <code>qa_recompute.py</code> (expect 20 OK lines and <code>RESULT: PASS</code>). They read the raw CBK exports, which are not republished: download the same tables from the sources in section 3 and place them where the first lines of each script say.</li>
 </ol>
 <h2>Postscript: as at 9 December 2026</h2>
-<p>The CBK Monetary Policy Committee held the Central Bank Rate at 8.75% at its meeting on 9 December 2026, the fifth consecutive hold since the cut to 8.75% in February 2026, and said it will meet again in February 2027 (CBK press release of 9 December 2026, read 11 December 2026). The same release gives November 2026 inflation of 7.6% (7.3% in October) and an average commercial-bank lending rate of 14.3% in November (14.4% in October); the October values agree, after rounding, with the 7.32% and 14.37% used in this project. These months fall after the estimation sample (credit growth ends Sep 2026; lending rate and inflation end Oct 2026), and no result, chart or table in this project was recomputed or changed.</p><p class="note">The source data are licensed. This page shows derived aggregates only, no record-level data.</p><p><a href="index.html">Back to the project</a></p></article></div></main>
+<p>The CBK Monetary Policy Committee held the Central Bank Rate at 8.75% at its meeting on 9 December 2026, the fifth consecutive hold since the cut to 8.75% in February 2026, and said it will meet again in February 2027 (CBK press release of 9 December 2026, read 11 December 2026). The same release gives November 2026 inflation of 7.6% (7.3% in October) and an average commercial-bank lending rate of 14.3% in November (14.4% in October); the October values agree, after rounding, with the 7.32% and 14.37% used in this project. These months fall after the estimation sample (credit growth ends Sep 2026; lending rate and inflation end Oct 2026), and no result, chart or table in this project was recomputed or changed.</p><p class="note">Each source&#x27;s reuse terms, or the fact that none was found, are recorded in the source table on the verify page. This page shows derived aggregates only, no record-level data.</p><p><a href="./">Back to the project</a></p></article></div><div class="wrap"><p class="small report-error">Found an error? Email muhinja2002@gmail.com with the page and the figure; I will check it against the source and log any change on the <a href="../../method.html">Method and corrections</a> page.</p></div></main>
 <footer class="site" id="contact"><div class="wrap">
 <p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
 <p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
 <p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
-<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a></p></nav>
-<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a> · <a href="../../method.html">Method and corrections</a> · <a href="../../privacy.html">Privacy</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="mailto:muhinja2002@gmail.com?subject=CV%20request">CV on request</a></p>
 </div></footer>
 <script src="../../assets/site.js" defer></script>
 </body>

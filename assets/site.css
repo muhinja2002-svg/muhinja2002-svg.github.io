@@ -1,20 +1,20 @@
 /* Ledger-paper theme. System fonts only: no third-party requests. */
 :root{
-  --paper:#EEF2E8; --sheet:#F8FAF3; --ink:#16211B; --ink2:#435148; --rule:#BCC8B5; --tick:#1A6444; --flag:#9E2229; --pen:#1B3B7A; --on-ink:#F8FAF3;
+  --paper:#EEF2E8; --sheet:#F8FAF3; --ink:#16211B; --ink2:#435148; --rule:#BCC8B5; --edge:#6B7A65; --tick:#1A6444; --flag:#9E2229; --pen:#1B3B7A; --on-ink:#F8FAF3;
   --serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;
   color-scheme:light;
 }
 :root[data-theme="dark"]{
-  --paper:#0F1914; --sheet:#16231C; --ink:#E7EFE8; --ink2:#A9B9AE; --rule:#2E4036; --tick:#7ED8A8; --flag:#FF9C95; --pen:#A5C0FF; --on-ink:#0F1914; color-scheme:dark;
+  --paper:#0F1914; --sheet:#16231C; --ink:#E7EFE8; --ink2:#A9B9AE; --rule:#2E4036; --edge:#6F7D69; --tick:#7ED8A8; --flag:#FF9C95; --pen:#A5C0FF; --on-ink:#0F1914; color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--paper:#0F1914; --sheet:#16231C; --ink:#E7EFE8; --ink2:#A9B9AE; --rule:#2E4036; --tick:#7ED8A8; --flag:#FF9C95; --pen:#A5C0FF; --on-ink:#0F1914; color-scheme:dark;}
+  :root:not([data-theme="light"]){--paper:#0F1914; --sheet:#16231C; --ink:#E7EFE8; --ink2:#A9B9AE; --rule:#2E4036; --edge:#6F7D69; --tick:#7ED8A8; --flag:#FF9C95; --pen:#A5C0FF; --on-ink:#0F1914; color-scheme:dark;}
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:1rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans);font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 var(--sans);font-variant-numeric:tabular-nums}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--pen);text-underline-offset:.18em}
 a:hover{text-decoration-thickness:2px}
@@ -22,7 +22,7 @@ a:hover{text-decoration-thickness:2px}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--on-ink);padding:.6rem 1rem;z-index:10}
 .skip:focus{left:0}
 .wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
-.prose{max-width:44rem}
+.prose{max-width:68ch}
 header.site{border-bottom:1px solid var(--rule)}
 header.site .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-top:.9rem;padding-bottom:.9rem}
 .brand{font:600 1.15rem var(--serif);color:var(--ink);text-decoration:none}
@@ -57,7 +57,6 @@ section.hero{border-top:0;padding-top:2.75rem}
 .ledger table{width:100%;border-collapse:collapse;background:var(--sheet)}
 .ledger th,.ledger td{padding:.5rem .55rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule);font-size:.92rem}
 .ledger th{font-weight:600;color:var(--ink2)}
-.ledger td.fig{white-space:nowrap}
 .res{font-weight:600}
 .res.ok{color:var(--tick)} .res.bad{color:var(--flag)}
 .ledger tr.bad td{background:color-mix(in srgb,var(--flag) 9%,var(--sheet))}
@@ -75,7 +74,7 @@ select,input[type=search]{font:inherit;background:var(--sheet);color:var(--ink);
 .count{margin:0 0 1rem;color:var(--ink2);font-size:.95rem}
 .js-only{display:none}.js .js-only{display:block}.js .controls.js-only{display:flex}
 /* cards */
-.cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(19.5rem,1fr));margin:0;padding:0;list-style:none}
+.cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(19.5rem,100%),1fr));margin:0;padding:0;list-style:none}
 .card{background:var(--sheet);border:1px solid var(--rule);border-top:3px solid var(--ink);padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem}
 .card[hidden]{display:none}
 .card.lead{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:1.25rem}
@@ -132,3 +131,88 @@ footer.site p{margin:0 0 .5rem;max-width:46rem}
 .hero-fig.sm{font-size:1.5rem;margin-top:.35rem}
 .rolelinks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0;padding:0;list-style:none}
 .guide-meta{font-size:.95rem;color:var(--ink2)}
+
+/* ---- S6 polish ---- */
+/* step 6: reading width. Text is capped near 68 characters; tables and charts keep their own width and scroll */
+.readcol{max-width:none}
+.readcol>p,.readcol>ul,.readcol>ol,.readcol>h1,.readcol>h2,.readcol>h3,.readcol>.note,.readcol>.box,.readcol>pre,.readcol>blockquote,.readcol>.kicker,.readcol>.guide-meta{max-width:68ch}
+.readcol>figure,.readcol>.tablewrap{max-width:60rem}
+.proofwrap{max-width:60rem}
+/* step 7: low-emphasis links in the hero */
+.textlink{align-self:center;color:var(--pen);font-weight:600}
+.browse{padding:1.75rem 0}
+.browse h2{font-size:1.15rem}
+/* step 4: numbers line up on the right */
+.tablewrap th.num,.tablewrap td.num,.ledger th.num,.ledger td.num{text-align:right;font-variant-numeric:tabular-nums}
+.ledger tbody th{font-weight:400;color:var(--ink)}
+/* hero ledger on a phone: each row becomes labelled lines. Roles on the table, rows and cells keep the table meaning for screen readers. */
+@media (max-width:40rem){
+  .ledger table,.ledger tbody,.ledger tr,.ledger th,.ledger td{display:block;width:100%}
+  .ledger thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .ledger tr{border-bottom:1px solid var(--rule);padding:.5rem 0}
+  .ledger th,.ledger td{border:0;padding:.15rem .1rem;text-align:left}
+  .ledger td[data-label]::before{content:attr(data-label) ": ";font-weight:600;color:var(--ink2)}
+  .ledger tbody th[data-label]{font-weight:600;padding-bottom:.3rem}
+}
+/* step 8: charts keep a white panel in both themes, so a white-background PNG reads as an exhibit */
+figure.chart{margin:1.5rem 0}
+figure.chart .panel{background:#fff;border:1px solid var(--rule);padding:.75rem;border-radius:2px;overflow-x:auto}
+figure.chart img{margin:0 auto}
+/* step 9: cards */
+.card .kind{font-size:.82rem;font-weight:600;letter-spacing:.02em;color:var(--ink2);margin:0}
+.card .synword,.synbadge{color:var(--flag);font-weight:600}
+.synbadge{font:600 .72rem var(--sans);border:1px solid var(--flag);padding:.05rem .4rem;border-radius:2px;margin-left:.6rem;vertical-align:middle;letter-spacing:.02em}
+.checked{font-size:.92rem;color:var(--ink2);margin:0 0 .75rem}
+.nextlink{margin-top:.75rem}
+option:disabled{color:var(--ink2)}
+.ledger .tablewrap{border:0;margin:0}
+.ledger .tablewrap th{background:transparent}
+/* step 15: At a glance */
+.glance-box{margin:1.25rem 0;padding:.75rem 1rem;border:1px solid var(--rule);border-left:3px solid var(--pen);background:var(--sheet);max-width:68ch}
+.glance-box h2{font-size:1rem;margin:0 0 .5rem}
+.glance{display:grid;gap:.4rem;margin:0}
+.glance>div{display:grid;grid-template-columns:9.5rem 1fr;gap:.75rem}
+.glance dt{font-weight:600;color:var(--ink2);font-size:.9rem}
+.glance dd{margin:0}
+@media (max-width:40rem){.glance>div{grid-template-columns:1fr;gap:.1rem}}
+/* step 16: scope table */
+.scope-box{margin:1.5rem 0;max-width:60rem}
+details.scope-box>summary{cursor:pointer;font-weight:600;color:var(--pen);padding:.4rem 0}
+.scope-box table.scope td{vertical-align:top}
+/* step 17: Sample-to-Scope request builder */
+.request-box{margin-top:1.5rem;padding:1rem 1.1rem;border:1px solid var(--rule);background:var(--sheet);max-width:40rem}
+.request-box h3{margin:0 0 .5rem}
+.request .field,#req .field{margin:.9rem 0}
+#req label{display:block;font-weight:600;margin-bottom:.25rem}
+#req .req{font-weight:400;color:var(--ink2);font-size:.9rem}
+#req input,#req select{width:100%;max-width:24rem;min-height:2.75rem;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);padding:.4rem .6rem}
+#req .hint{margin:.25rem 0 0;font-size:.9rem;color:var(--ink2)}
+.req-err{color:var(--flag);font-weight:600}
+/* step 18: synthetic sample cards */
+.samples{list-style:none;padding:0;margin:1rem 0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(19.5rem,100%),1fr))}
+.sample{border:1px solid var(--rule);background:var(--sheet);padding:1rem}
+.sample h3{margin:0 0 .35rem;font-size:1.05rem}
+.sample .meta{margin:0 0 .5rem;color:var(--ink2);font-size:.92rem}
+.sample .sheets{margin:.4rem 0 0;padding-left:1.1rem;font-size:.9rem;max-height:18rem;overflow:auto}
+.sample details{margin:.5rem 0}
+/* step 23 */
+.seg{overflow:visible}
+.sample .sheets{max-height:none}
+footer.site a,.links a,.crumb a,summary{min-height:24px}
+footer.site a,.links a,.crumb a{display:inline-block}
+/* step 25: print Hire and verify pages */
+@media print{footer.site nav,.request-box,.actions{display:none}main a[href^="http"]::after{content:" (" attr(href) ")";overflow-wrap:anywhere}}
+/* control borders, approved */
+.themebtn,#req input,#req select{border-color:var(--edge)}
+
+/* narrow screens: long addresses, formulas and controls must wrap */
+p,li,dd,code,h1,h2,h3{overflow-wrap:anywhere}
+.tablewrap code{overflow-wrap:normal}
+.controls,.controls>*{min-width:0;max-width:100%}
+.controls select{min-width:0;width:100%}
+.seg{flex-wrap:wrap}
+.card[hidden],.card.lead[hidden]{display:none}
+/* hero: the ledger gets the full width */
+.herogrid{grid-template-columns:minmax(0,1fr)}
+.herogrid>div{max-width:46rem}
+.seg button{flex:1 1 auto}

@@ -1,0 +1,30 @@
+# Rawlings Muhinja
+
+> Rawlings Muhinja. Financial reconciliation analyst in Nairobi, Kenya. Published figures reconciled to primary sources; credit-loss and default models in Excel, SQL and Python.
+
+## Work
+
+- [Reconciliation and credit risk work](https://muhinja2002-svg.github.io/projects.html): Reconciliation, credit-loss and default projects by Rawlings Muhinja.
+- [Skills and proof](https://muhinja2002-svg.github.io/skills.html): Every skill listed by Rawlings Muhinja links to a project that shows it: Excel, SQL, Python, credit risk, IFRS 9, reconciliation.
+- [Kenya Central Bank Rate and Bank Lending Rates, 2022-2026](https://muhinja2002-svg.github.io/projects/kenya-policy-rate-transmission-monitor/): How Kenyan bank lending rates moved with the Central Bank Rate from 2023 to 2026: a 0.79-point association, tested six ways and recomputed from raw files.
+- [Kenya's Treasury, CBK, KNBS and SASRA figures compared](https://muhinja2002-svg.github.io/projects/kenya-public-figures-reconciliation/): A side-by-side check of 25 figures that Kenya's Treasury, central bank, statistics bureau and Sacco regulator publish: 77 of 135 comparisons did not match.
+- [Month-end close with eTIMS and VAT for a Kenyan retailer](https://muhinja2002-svg.github.io/projects/kenyan-sme-month-end-close-etims-vat/): A hardware retailer’s bank, M-Pesa, eTIMS, VAT and payroll records reconciled, with each exception listed.
+- [SaaS month-end close, budget variance and cash runway](https://muhinja2002-svg.github.io/projects/saas-fpa-pack-close-three-statements-runway/): A subscription software company’s close, budget against actual, three statements and cash runway.
+- [SACCO Loan Loss Model: IFRS 9 Expected Credit Loss](https://muhinja2002-svg.github.io/projects/sacco-expected-credit-loss-model/): An Excel and Python model that estimates expected credit loss for a SACCO loan book under rate and inflation shocks, with arrears roll rates and checks.
+- [US Mortgage Default Model with a 2026 Stress Overlay](https://muhinja2002-svg.github.io/projects/us-mortgage-default-model/): A tested mortgage default scorecard on 2019 Fannie Mae loans: out-of-time AUC, measured over-prediction and a stress overlay on the FHFA 2026 severe path.
+- [Mortgage Credit Risk Disclosure — Five Kenyan Lenders](https://muhinja2002-svg.github.io/verify-banking-mortgage.html): Sources, method and what was and was not resolved.
+- [Co-operative Bank of Kenya — NPL Trajectory Reconciliation](https://muhinja2002-svg.github.io/verify-coop-bank.html): Sources, method and what was and was not resolved.
+- [Kenya Power — Auditor-General Reconciliation](https://muhinja2002-svg.github.io/verify-kenya-power.html): Sources, method and what was and was not resolved.
+- [SACCO Sector — NPL & Delinquency Comparison](https://muhinja2002-svg.github.io/verify-sacco.html): Sources, method and what was and was not resolved.
+
+## Method and boundaries
+
+- [About and method](https://muhinja2002-svg.github.io/about.html): About Rawlings Muhinja: a financial reconciliation analyst in Nairobi, Kenya who checks figures against primary sources and models credit losses and defaults.
+- [Reconciliation guides](https://muhinja2002-svg.github.io/guides.html): Step-by-step reconciliation guides by Rawlings Muhinja, sourced to official pages and dated with the day they were last reviewed.
+- Findings, not allegations: results are stated as did not match or could not be verified.
+- Not an auditor, lawyer or tax adviser: no audit opinions, tax advice, legal advice or compliance opinions.
+- The sample files and the synthetic projects use invented data and are labelled Synthetic.
+
+## Hire
+
+- [Hire Rawlings Muhinja](https://muhinja2002-svg.github.io/hire.html): Hire Rawlings Muhinja for reconciliation, credit risk analytics and financial data work in Nairobi, Kenya, remote or on site.

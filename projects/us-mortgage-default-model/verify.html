@@ -31,7 +31,7 @@
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="../../index.html">Rawlings Muhinja</a>
+<a class="brand" href="../../">Rawlings Muhinja</a>
 <nav class="main" aria-label="Main"><ul>
 <li><a href="../../projects.html" aria-current="page">Work</a></li>
 <li><a href="../../skills.html">Skills</a></li>
@@ -41,62 +41,70 @@
 <li><button class="themebtn js-inline" id="themebtn" type="button">Dark mode</button></li>
 </ul></nav></div></header>
 <main id="main">
-<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="index.html">A mortgage default model, tested on loans it had not seen</a></p>
-<article class="article" style="max-width:52rem"><p class="kicker">A mortgage default model, tested on loans it had not seen</p><h1>How this was verified</h1>
+<div class="wrap"><p class="crumb"><a href="../../projects.html">Work</a> / <a href="./">A mortgage default model, tested on loans it had not seen</a></p>
+<article class="article readcol"><p class="kicker">A mortgage default model, tested on loans it had not seen</p><h1>How this was verified: mortgage default model</h1><section class="glance-box" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl class="glance"><div><dt>What this checks</dt><dd>A lender or investor holding one year of US single-family mortgages wants to know which loan and borrower characteristics predict reaching 90 or more days past due within 12 months, and how much losses on the remaining balance would rise under the Federal Housing Finance Agency (FHFA) 2026 severely adverse path.</dd></div><div><dt>Data</dt><dd>The sample is a 10% share of loans chosen by a fixed rule from four files holding every 2019 acquisition quarter: 196,411 loans and 7,714,307 loan-months, of which 56,143 loans were still open at December 2025.</dd></div><div><dt>Tool</dt><dd>Python, pytest</dd></div><div><dt>Last updated</dt><dd>22 December 2026</dd></div><div><dt>What it does not claim</dt><dd>Levels are over-predicted out of time (ratio 1.49).</dd></div></dl></section>
 <p>All figures on this page are aggregates derived from Fannie Mae's published loan performance data for 2019 loans, plus public regulator figures. No loan-level records are shown.</p>
 <h2>What is being checked</h2>
 <p>A lender or investor holding one year of US single-family mortgages wants to know which loan and borrower characteristics predict reaching 90 or more days past due within 12 months, and how much losses on the remaining balance would rise under the Federal Housing Finance Agency (FHFA) 2026 severely adverse path. The project page shows three figures: an out-of-time ranking score (AUC) of 0.872, a predicted default rate of 0.78% against 0.52% observed, and a nine-quarter default probability that rises from 2.2% to 7.7% under stress. Each is traced below.</p>
 <h2>Sources</h2>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 1, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Source</th>
-<th>Address</th>
-<th>Accessed</th>
-<th>Terms</th>
+<th>Publisher</th>
+<th>Link to the primary document</th>
+<th>Retrieved</th>
+<th>Reuse terms</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Fannie Mae Single-Family Loan Performance Data, files for 2019 Q1 to Q4 (Q2 2026 release, 29 Oct 2026)</td>
-<td>https://capitalmarkets.fanniemae.com/credit-risk-transfer/single-family-credit-risk-transfer/fannie-mae-single-family-loan-performance-data</td>
-<td>2026-12-09</td>
+<td>Fannie Mae Single-Family Loan Performance Data, files for 2019 Q1 to Q4 (Q2 2026 release, 29 October 2026)</td>
+<td>Fannie Mae</td>
+<td><a href="https://capitalmarkets.fanniemae.com/credit-risk-transfer/single-family-credit-risk-transfer/fannie-mae-single-family-loan-performance-data">capitalmarkets.fanniemae.com</a></td>
+<td>9 December 2026</td>
 <td>Registration and terms apply. Files were processed locally and are not republished; only derived aggregates are shown.</td>
 </tr>
 <tr>
 <td>Fannie Mae Glossary and File Layout (PDF dated 11/9/2026)</td>
-<td>same page</td>
-<td>2026-12-09</td>
+<td>Fannie Mae</td>
+<td><a href="https://capitalmarkets.fanniemae.com/credit-risk-transfer/single-family-credit-risk-transfer/fannie-mae-single-family-loan-performance-data">capitalmarkets.fanniemae.com</a></td>
+<td>9 December 2026</td>
 <td>Documentation; column positions and code meanings only.</td>
 </tr>
 <tr>
-<td>FHFA 2026 Dodd-Frank Act Stress Test results, severely adverse scenario (14 Aug 2026)</td>
-<td>https://www.fhfa.gov/reports/stress-tests-report/2026</td>
-<td>2026-12-08</td>
+<td>FHFA 2026 Dodd-Frank Act Stress Test results, severely adverse scenario (14 August 2026)</td>
+<td>Federal Housing Finance Agency</td>
+<td><a href="https://www.fhfa.gov/reports/stress-tests-report/2026">fhfa.gov</a></td>
+<td>8 December 2026</td>
 <td>Public US government publication.</td>
 </tr>
 <tr>
 <td>FHFA DFAST 2026 Summary Instructions and Guidance</td>
-<td>https://www.fhfa.gov/document/dfast-2026-summary-instructions-and-guidance.pdf</td>
-<td>2026-12-08</td>
+<td>Federal Housing Finance Agency</td>
+<td><a href="https://www.fhfa.gov/document/dfast-2026-summary-instructions-and-guidance.pdf">fhfa.gov</a></td>
+<td>8 December 2026</td>
 <td>Public US government publication. Ten quarters of six scenario series were transcribed and re-checked against the source with no differences.</td>
 </tr>
 <tr>
 <td>Fannie Mae 2026 DFAST public disclosure</td>
-<td>https://www.fanniemae.com/media/document/pdf/2026-dfast-public-disclosure.pdf</td>
-<td>2026-12-08</td>
+<td>Fannie Mae</td>
+<td><a href="https://www.fanniemae.com/media/document/pdf/2026-dfast-public-disclosure.pdf">fanniemae.com</a></td>
+<td>8 December 2026</td>
 <td>Public company disclosure; one figure cited for context.</td>
 </tr>
 <tr>
 <td>FHFA purchase-only House Price Index, United States, via FRED (series HPIPONM226S)</td>
-<td>https://fred.stlouisfed.org/series/HPIPONM226S</td>
-<td>2026-12-09</td>
+<td>FHFA, via FRED (Federal Reserve Bank of St. Louis)</td>
+<td><a href="https://fred.stlouisfed.org/series/HPIPONM226S">fred.stlouisfed.org</a></td>
+<td>9 December 2026</td>
 <td>Public data. One growth factor was used: December 2025 value of 439.32 over the 2019 average of 268.70, which is 1.635.</td>
 </tr>
 <tr>
 <td>Freddie Mac Single-Family Loan-Level Dataset General User Guide</td>
-<td>https://www.freddiemac.com/fmac-resources/research/pdf/general_user_guide_july_2026.pdf</td>
-<td>2026-12-05</td>
+<td>Freddie Mac</td>
+<td><a href="https://www.freddiemac.com/fmac-resources/research/pdf/general_user_guide_july_2026.pdf">freddiemac.com</a></td>
+<td>5 December 2026</td>
 <td>Used to cross-check definitions only; no Freddie Mac data used.</td>
 </tr>
 </tbody>
@@ -121,7 +129,7 @@
 <p><strong>Figure 3, 2.2% to 7.7%.</strong> The quarterly overlay table lists, for each of nine quarters and each scenario, the average quarterly default chance and the cumulative default probability. The last row gives 2.21% for the baseline and 7.73% for the severely adverse path, matching the summary table; the first-quarter cumulative value equals the first-quarter average chance; the table rises every quarter, and the severely adverse path sits above the baseline in every quarter. The cumulative figure is the average across loans of each loan's own cumulative probability, so it cannot be rebuilt by compounding the portfolio-average quarterly chance: that shortcut gives 3.0% and 11.7%, because risk differs widely between loans. Rebuilding the figure needs the loan-level scores, so repeat the real run under Reproduce.</p>
 <h2>Findings</h2>
 <p>Scorecard, out of time (fitted to December 2022, tested after December 2023):</p>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 2, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Measure</th>
@@ -175,34 +183,34 @@
 <li><strong>Default curves.</strong> Cumulative first default at 84 months on book is 6.4% for loans originated in the first quarter of 2019 (31,903 loans), 6.5% for the second (49,883), 5.9% for the third (71,095) and 5.1% for the fourth (43,530). Most of it arrives in the 2020 to 2021 forbearance period, when many loans passed 90 days late and later recovered, so the curves overstate eventual credit loss.</li>
 <li><strong>Stress overlay</strong> on the 56,143 loans open at December 2025 (balance $10.16 billion):</li>
 </ul>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 3, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Scenario</th>
-<th>9-quarter default probability</th>
-<th>Loss ($ million)</th>
-<th>Loss, % of balance</th>
+<th class="num">9-quarter default probability</th>
+<th class="num">Loss ($ million)</th>
+<th class="num">Loss, % of balance</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>FHFA baseline</td>
-<td>2.21%</td>
-<td>12.0</td>
-<td>0.118%</td>
+<td class="num">2.21%</td>
+<td class="num">12.0</td>
+<td class="num">0.118%</td>
 </tr>
 <tr>
 <td>FHFA severely adverse</td>
-<td>7.73%</td>
-<td>41.3</td>
-<td>0.406%</td>
+<td class="num">7.73%</td>
+<td class="num">41.3</td>
+<td class="num">0.406%</td>
 </tr>
 </tbody>
 </table></div>
 <p><em>Illustrative: assumed link coefficients; not the regulator's method.</em></p>
 <p>Loss given default stays at its 5% floor: 99.6% of the open loans have a mark-to-market loan-to-value below 60% after 63.5% house-price growth, so a house-price fall of about 30% barely moves it and nearly all the stress comes from default probability. For context, the FHFA scenario runs nine quarters from Q1 2026 to Q1 2028, with unemployment rising 5.5 percentage points to a 10% peak in the seventh quarter, and Fannie Mae reports a severely adverse credit-loss rate of 0.51% of average portfolio balance across all vintages; that denominator and population are different, so the figures are not comparable.</p>
 <h2>Check results</h2>
-<div class="tablewrap" role="region" aria-label="Table, scrolls sideways on small screens" tabindex="0"><table>
+<div class="tablewrap" role="region" aria-label="Table 4, scrolls sideways on small screens" tabindex="0"><table>
 <thead>
 <tr>
 <th>Check</th>
@@ -255,14 +263,14 @@
 </ul>
 <h2>Reproduce</h2>
 <p>Pipeline test on constructed loans (Windows PowerShell, Python 3.11 or later), from a clean folder containing the project's code folder:</p>
-<pre><code class="language-powershell">python -m venv .venv
+<pre tabindex="0"><code class="language-powershell">python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r code\requirements.txt
 python code\run_pipeline.py --synthetic-fixture      # about 30 seconds
 python -m pytest code\tests -q                        # 21 tests
 </code></pre>
 <p>Real run, after registering with Fannie Mae and unzipping the 2019 quarterly files to <code>C:\fannie\2019Q1</code> to <code>2019Q4</code> (kept outside the project folder):</p>
-<pre><code class="language-powershell">python code\run_pipeline.py --check-layout --layout code\layout_combined_full.json --combined C:\fannie\2019Q1\2019Q1.csv --check-rows 2000000
+<pre tabindex="0"><code class="language-powershell">python code\run_pipeline.py --check-layout --layout code\layout_combined_full.json --combined C:\fannie\2019Q1\2019Q1.csv --check-rows 2000000
 python code\run_pipeline.py --layout code\layout_combined_full.json --sample-frac 0.1 --hpi-growth 1.635 --combined C:\fannie\2019Q1\2019Q1.csv C:\fannie\2019Q2\2019Q2.csv C:\fannie\2019Q3\2019Q3.csv C:\fannie\2019Q4\2019Q4.csv --out outputs\real-run-4q
 </code></pre>
 <p>The real run takes 6 to 9 minutes and is deterministic for a given layout, sample fraction and factor. Code, tests and aggregate output tables are published with this project; raw Fannie Mae files are not.</p>
@@ -274,13 +282,13 @@ python code\run_pipeline.py --layout code\layout_combined_full.json --sample-fra
 <li>FRED, Purchase Only House Price Index for the United States (HPIPONM226S): source of the house-price growth factor.</li>
 <li>Freddie Mac, Single-Family Loan-Level Dataset General User Guide: delinquency and exit-code definitions.</li>
 <li>Fannie Mae, Single-Family Loan Performance Data: the dataset, file layout and terms.</li>
-</ul><p class="note">Not affiliated with or endorsed by Fannie Mae or the Federal Housing Finance Agency. Derived aggregates only; no loan-level records are shown or republished.</p><p><a href="index.html">Back to the project</a></p></article></div></main>
+</ul><p class="note">Not affiliated with or endorsed by Fannie Mae or the Federal Housing Finance Agency. Derived aggregates only; no loan-level records are shown or republished.</p><p><a href="./">Back to the project</a></p></article></div><div class="wrap"><p class="small report-error">Found an error? Email muhinja2002@gmail.com with the page and the figure; I will check it against the source and log any change on the <a href="../../method.html">Method and corrections</a> page.</p></div></main>
 <footer class="site" id="contact"><div class="wrap">
 <p>Rawlings Muhinja | Independent Financial Analysis. Based in Nairobi, Kenya (East Africa Time, UTC+3).</p>
 <p>Findings are factual: what matched, what did not match, and what could not be verified. Nothing here is an audit opinion, a compliance result, legal or tax advice, or a promise to recover money. Simulated data is labelled Synthetic wherever it appears.</p>
 <p>This site has no analytics, no tracking scripts and no cookies. Your theme and market choice are kept in your own browser only.</p>
-<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a></p></nav>
-<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="../../Rawlings-Muhinja-CV.pdf">CV (PDF)</a></p>
+<nav aria-label="Roles and guides"><p><a href="../../roles/reconciliation-and-close.html">Reconciliation and close</a> · <a href="../../roles/credit-risk-and-portfolio-analytics.html">Credit risk and portfolio analytics</a> · <a href="../../roles/financial-data-and-economics.html">Financial data and economics</a> · <a href="../../guides.html">Guides</a> · <a href="../../method.html">Method and corrections</a> · <a href="../../privacy.html">Privacy</a></p></nav>
+<p><a href="mailto:muhinja2002@gmail.com">muhinja2002@gmail.com</a> · <a href="https://www.linkedin.com/in/rawlings-muhinja" rel="me">LinkedIn</a> · <a href="https://github.com/muhinja2002-svg" rel="me">GitHub</a> · <a href="https://rawlingsmuhinja.substack.com" rel="me">Substack</a> · <a href="https://medium.com/@rawlingsmuhinja" rel="me">Medium</a> · <a href="mailto:muhinja2002@gmail.com?subject=CV%20request">CV on request</a></p>
 </div></footer>
 <script src="../../assets/site.js" defer></script>
 </body>
