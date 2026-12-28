@@ -4,7 +4,7 @@
 
 ## Work
 
-- [Reconciliation and credit risk work](https://muhinja2002-svg.github.io/projects.html): Reconciliation, credit-loss and default projects by Rawlings Muhinja.
+- [Reconciliation and credit risk work](https://muhinja2002-svg.github.io/projects.html): 11 documented projects. The directory can be filtered by market, role and skill and searched by title, skill, tool or method in the visitor’s browser.
 - [Skills and proof](https://muhinja2002-svg.github.io/skills.html): Every skill listed by Rawlings Muhinja links to a project that shows it: Excel, SQL, Python, credit risk, IFRS 9, reconciliation.
 - [Kenya Central Bank Rate and Bank Lending Rates, 2022-2026](https://muhinja2002-svg.github.io/projects/kenya-policy-rate-transmission-monitor/): How Kenyan bank lending rates moved with the Central Bank Rate from 2023 to 2026: a 0.79-point association, tested six ways and recomputed from raw files.
 - [Kenya's Treasury, CBK, KNBS and SASRA figures compared](https://muhinja2002-svg.github.io/projects/kenya-public-figures-reconciliation/): A side-by-side check of 25 figures that Kenya's Treasury, central bank, statistics bureau and Sacco regulator publish: 77 of 135 comparisons did not match.
@@ -17,7 +17,7 @@
 - [Kenya Power — Auditor-General Reconciliation](https://muhinja2002-svg.github.io/verify-kenya-power.html): Sources, method and what was and was not resolved.
 - [SACCO Sector — NPL & Delinquency Comparison](https://muhinja2002-svg.github.io/verify-sacco.html): Sources, method and what was and was not resolved.
 
-- [Research and analysis](https://muhinja2002-svg.github.io/writing.html): Six edited research articles on bank capital, SACCO risk disclosure, reconciliation automation, mortgage credit risk, Kenya Power receivables and bank NPL movements.
+- [Research and analysis](https://muhinja2002-svg.github.io/writing.html): Six curated research articles on bank capital, SACCO risk disclosure, reconciliation automation, mortgage credit risk, Kenya Power receivables and bank NPL movements, with links to supporting verification records where available.
 
 ## Method and boundaries
 
