@@ -8,7 +8,20 @@ from urllib.parse import unquote, urlsplit
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-HTML_FILES = sorted(p for p in ROOT.rglob("*.html") if ".git" not in p.parts)
+def is_verification_token(path: Path) -> bool:
+    """Google Search Console serves a plain-text token in an .html file, not a page."""
+    if not path.name.startswith("google"):
+        return False
+    try:
+        return path.read_text(encoding="utf-8").strip().startswith("google-site-verification:")
+    except OSError:
+        return False
+
+
+HTML_FILES = sorted(
+    p for p in ROOT.rglob("*.html")
+    if ".git" not in p.parts and not is_verification_token(p)
+)
 ERRORS: list[str] = []
 WARNINGS: list[str] = []
 
