@@ -15,7 +15,7 @@
   var saved=get('theme'); if(saved==='dark'||saved==='light') r.setAttribute('data-theme',saved);
   function current(){var t=r.getAttribute('data-theme'); if(t) return t; return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
   var tb=d.getElementById('themebtn');
-  function label(){ if(tb){ var n=current()==='dark'?'light':'dark'; tb.textContent=n==='dark'?'Dark mode':'Light mode'; tb.setAttribute('aria-label','Switch to '+n+' mode'); } }
+  function label(){ if(tb){ var isDark=current()==='dark'; var n=isDark?'light':'dark'; tb.textContent=n==='dark'?'Dark mode':'Light mode'; tb.setAttribute('aria-label','Switch to '+n+' mode'); tb.setAttribute('aria-pressed',isDark?'true':'false'); } }
   if(tb){ tb.addEventListener('click',function(){var n=current()==='dark'?'light':'dark'; r.setAttribute('data-theme',n); set('theme',n); label();}); label(); }
   /* filters */
   var cards=[].slice.call(d.querySelectorAll('.card[data-market]')); if(!cards.length) return;
