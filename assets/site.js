@@ -7,7 +7,7 @@
   brandIcon.rel='icon'; brandIcon.type='image/svg+xml'; brandIcon.href='/favicon.svg';
   d.head.appendChild(brandIcon);
   var touchIcon=d.querySelector('link[rel="apple-touch-icon"]');
-  if(touchIcon){touchIcon.href='/assets/rawlings-muhinja-avatar.png';touchIcon.sizes='180x180';}
+  if(touchIcon){touchIcon.href='/assets/rawlings-muhinja-avatar.png';touchIcon.removeAttribute('sizes');}
 
   function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
   function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
