@@ -98,8 +98,8 @@ nav.main a{
 }
 nav.main a:hover{background:var(--sheet);border-color:var(--rule)}
 nav.main a[aria-current="page"]{background:var(--sheet);border-color:var(--rule);color:var(--edge)}
-nav.main a[href="hire.html"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
-nav.main a[href="hire.html"]:hover{background:var(--edge);border-color:var(--edge)}
+nav.main a[href$="hire.html"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+nav.main a[href$="hire.html"]:hover{background:var(--edge);border-color:var(--edge)}
 button{font:inherit;cursor:pointer}
 .themebtn{
   display:inline-flex;align-items:center;justify-content:center;min-height:44px;
