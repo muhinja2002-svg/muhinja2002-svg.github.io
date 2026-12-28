@@ -391,6 +391,7 @@ p,li,dd,h1,h2,h3{overflow-wrap:break-word}
 
 /* Audience routing and editorial index */
 .stats-band{
+  padding:0;border-top:0;
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
   gap:1px;margin:0 0 .5rem;background:var(--rule);
   border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;
