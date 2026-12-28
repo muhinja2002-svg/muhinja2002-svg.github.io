@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="190" fill="#103F3D"/>
+  <g fill="#F4F0E7" font-family="Georgia, 'Times New Roman', serif" font-weight="400">
+    <text x="172" y="690" font-size="585" letter-spacing="-35">R</text>
+    <text x="475" y="690" font-size="535" letter-spacing="-28">M</text>
+  </g>
+  <path d="M315 580 C420 625 520 755 720 790" fill="none" stroke="#B77758" stroke-width="27" stroke-linecap="round"/>
+</svg>
