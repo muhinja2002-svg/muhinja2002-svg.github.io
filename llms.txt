@@ -1,6 +1,6 @@
 # Rawlings Muhinja
 
-> Rawlings Muhinja. Financial reconciliation analyst in Nairobi, Kenya. Published figures reconciled to primary sources; credit-loss and default models in Excel, SQL and Python.
+> Rawlings Muhinja, financial reconciliation analyst in Nairobi, Kenya. Compares institution-reported figures with primary-source and regulator disclosures, documents matches and differences, and identifies what the available evidence cannot establish. Builds credit-loss and default models in Excel, SQL and Python.
 
 ## Work
 
@@ -17,9 +17,11 @@
 - [Kenya Power — Auditor-General Reconciliation](https://muhinja2002-svg.github.io/verify-kenya-power.html): Sources, method and what was and was not resolved.
 - [SACCO Sector — NPL & Delinquency Comparison](https://muhinja2002-svg.github.io/verify-sacco.html): Sources, method and what was and was not resolved.
 
+- [Research and analysis](https://muhinja2002-svg.github.io/writing.html): Six edited research articles on bank capital, SACCO risk disclosure, reconciliation automation, mortgage credit risk, Kenya Power receivables and bank NPL movements.
+
 ## Method and boundaries
 
-- [About and method](https://muhinja2002-svg.github.io/about.html): About Rawlings Muhinja: a financial reconciliation analyst in Nairobi, Kenya who checks figures against primary sources and models credit losses and defaults.
+- [About and method](https://muhinja2002-svg.github.io/about.html): About Rawlings Muhinja: a financial reconciliation analyst in Nairobi, Kenya who compares institutional figures with primary-source disclosures, documents what agrees or differs, and models credit losses and defaults.
 - [Reconciliation guides](https://muhinja2002-svg.github.io/guides.html): Step-by-step reconciliation guides by Rawlings Muhinja, sourced to official pages and dated with the day they were last reviewed.
 - Findings, not allegations: results are stated as did not match or could not be verified.
 - Not an auditor, lawyer or tax adviser: no audit opinions, tax advice, legal advice or compliance opinions.
