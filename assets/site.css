@@ -166,6 +166,8 @@ section.hero>h1{margin-bottom:.9rem}
   display:grid;grid-template-columns:minmax(0,1.04fr) minmax(19rem,.96fr);
   gap:clamp(2rem,4.2vw,4rem);align-items:center;
 }
+/* Keep the homepage copy aligned with the evidence panel on desktop. */
+@media(min-width:58.01rem){.herogrid{align-items:start}}
 .herogrid>div{max-width:48rem;min-width:0}
 .ledger{
   position:relative;min-width:0;overflow:hidden;
